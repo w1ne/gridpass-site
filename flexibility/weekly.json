@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-12-07T07:11:04Z",
+  "note": "Automatic URL/visible-content monitoring only. No regulatory changes are automatically asserted or approved.",
+  "checked_sources": 49,
+  "failed_sources": 2,
+  "watched_sources": 51,
+  "candidates": [
+    {
+      "code": "ES",
+      "title": "CNMC explanation and rollout dates",
+      "url": "https://www.cnmc.es/en/node/422002?back=news",
+      "kind": "Source text or PDF bytes changed; editorial review required",
+      "old_sha256": "6e2c27fcbbdb",
+      "new_sha256": "80f2a643622d"
+    },
+    {
+      "code": "SE",
+      "title": "Ei guidance on conditional connection agreements (reviewed 13 Aug 2026)",
+      "url": "https://ei.se/bransch/anslutning/villkorade-anslutningsavtal",
+      "kind": "Source text or PDF bytes changed; editorial review required",
+      "old_sha256": "648d9fb0b3d0",
+      "new_sha256": "6fb3c5b52345"
+    },
+    {
+      "code": "SE",
+      "title": "Ei July 2026 revised position",
+      "url": "https://ei.se/om-oss/nyheter/2026/2026-07-02-stallningstagande-om-villkorade-anslutningsavtal-har-uppdaterats",
+      "kind": "Source text or PDF bytes changed; editorial review required",
+      "old_sha256": "cca161680f26",
+      "new_sha256": "761c83c1958f"
+    },
+    {
+      "code": "AU",
+      "title": "SA Power Networks: flexible commercial and industrial connections",
+      "url": "https://control.sapowernetworks.com.au/connections/new-connections/commercial-industrial-and-developer-new-connections-typically-greater-than-100amps/flexible-connections-for-commercial-and-industrial-customers/",
+      "kind": "Source text or PDF bytes changed; editorial review required",
+      "old_sha256": "f7092da827d8",
+      "new_sha256": "59ea2ad7bd1c"
+    },
+    {
+      "code": "AU",
+      "title": "SA Power Networks: Connection Policy 2025–30",
+      "url": "https://www.sapowernetworks.com.au/public/download.jsp?id=333418",
+      "kind": "Source text or PDF bytes changed; editorial review required",
+      "old_sha256": "5692c572bc63",
+      "new_sha256": "a9e0c1b9db59"
+    },
+    {
+      "code": "AU",
+      "title": "SA Power Networks: NICC270 (30 June 2025)",
+      "url": "https://www.sapowernetworks.com.au/public/download.jsp?id=9685",
+      "kind": "Source text or PDF bytes changed; editorial review required",
+      "old_sha256": "ecc29b55f79d",
+      "new_sha256": "4c8755e45b81"
+    }
+  ],
+  "errors": [
+    {
+      "code": "LT",
+      "url": "https://www.vert.lt/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "code": "RO",
+      "url": "https://www.anre.ro/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1001)>"
+    }
+  ]
+}

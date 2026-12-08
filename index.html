@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GridPass | Grid capacity and flexible connections for factories and data centres</title>
+<meta name="description" content="Plan additional usable power for your factory or data centre. Compare connection options, existing capacity and on-site power. Start with a free site capacity review.">
+<meta name="theme-color" content="#0a1424">
+<meta name="google-site-verification" content="wu3_j0bxVMSL5tx93LIj8AWg1SOUz32uGsH7_7f7GsQ" /><meta name="msvalidate.01" content="1D5072AE2B21307412296CF6F7CBC962" />
+<link rel="canonical" href="https://gridpass.co/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://gridpass.co/">
+<meta property="og:title" content="Need more grid capacity? Get your GridPass">
+<meta property="og:description" content="Start with a free written site capacity review. Get a power summary, relevant connection options and a clear next step for your team.">
+<meta property="og:image" content="https://gridpass.co/brand-assets/social/gridpass-open-graph-1200x630.png?v=20261126"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="GridPass"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="alternate" type="application/rss+xml" title="GridPass blog" href="/gridpass-site/blog/rss.xml">
+<link rel="icon" type="image/png" href="/gridpass-site/img/gridpass-linkedin-logo.png?v=20261126" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gridpass.co/#organization","name":"GridPass","url":"https://gridpass.co/","logo":"https://gridpass.co/img/gridpass-linkedin-logo.png?v=20261126","description":"Site capacity assessments for factories and data centres: connection options, existing capacity, battery requirements and on-site power.","founder":[{"@type":"Person","name":"Andrii Shylenko"},{"@type":"Person","name":"Simon Barczi"}],"email":"andrii@gridpass.eu","areaServed":"Europe","sameAs":["https://www.instagram.com/gridpass_energy/","https://www.youtube.com/@gridpass_energy"]},{"@type":"WebSite","@id":"https://gridpass.co/#website","name":"GridPass","url":"https://gridpass.co/","publisher":{"@id":"https://gridpass.co/#organization"},"inLanguage":"en"}]}</script>
+<style>
+:root{--bg:#0a1424;--bg2:#0d1a2f;--panel:#101e35;--panel2:#16284a;--line:#22385e;--text:#eaf0f8;--muted:#8fa3c2;--faint:#4a5f82;
+--ok:#34d399;--bad:#f87171;--warn:#fbbf24;--blue:#60a5fa;--cool:#38bdf8;--sans:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;--mono:ui-monospace,'JetBrains Mono',Menlo,monospace;--w:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{max-width:100%;display:block}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+section{padding:104px 0;border-top:1px solid #16284a;position:relative}
+.eyebrow{font:600 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ok);margin:0 0 14px}
+h1,h2,h3{letter-spacing:-.025em;line-height:1.12;margin:0}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:800;max-width:820px}
+h3{font-size:20px;font-weight:700}
+.lead{font-size:clamp(17px,1.4vw,20px);color:#c5d3e8;max-width:720px;margin:18px 0 0}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px;border:1px solid transparent;transition:transform .15s,filter .15s,border-color .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.btn.p{background:var(--ok);color:#052016;box-shadow:0 8px 30px #34d39933}
+.btn.s{border-color:var(--line);background:#101e35aa}.btn.s:hover{border-color:var(--blue)}
+svg text{font-family:var(--sans)}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:#0a1424d9;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #16284a}
+nav .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.brand{font-weight:800;font-size:20px;display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-logo{display:block;width:34px;height:34px;flex:none;border-radius:9px;object-fit:cover}
+nav .links{display:flex;gap:24px;font-size:15px;color:var(--muted);flex:1}
+nav .links a{text-decoration:none}nav .links a:hover{color:var(--text)}
+nav .btn{padding:9px 16px;font-size:14px}
+.extra-nav{position:relative;font-size:14px}.extra-nav>summary{list-style:none;cursor:pointer;white-space:nowrap}.extra-nav>summary::-webkit-details-marker{display:none}.extra-panel{position:absolute;right:0;top:calc(100% + 18px);display:grid;gap:3px;min-width:210px;padding:9px;background:var(--bg2);border:1px solid var(--line);border-radius:9px;box-shadow:0 14px 25px #0009}.extra-panel a{display:block;padding:9px 11px;color:var(--text);white-space:nowrap;font-size:14px}.extra-panel a:hover{background:var(--panel2)}
+
+/* hero */
+.hero{padding:80px 0 72px;border:0;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-20% -10% auto;height:760px;background:radial-gradient(600px 340px at 20% 30%,#34d39922,transparent 70%),radial-gradient(700px 420px at 85% 20%,#60a5fa26,transparent 70%);pointer-events:none}
+.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff0d 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:linear-gradient(180deg,#000 0,transparent 70%);mask-image:linear-gradient(180deg,#000 0,transparent 70%);pointer-events:none}
+.hero .top{position:relative;z-index:1;display:grid;grid-template-columns:.86fr 1.14fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(40px,5vw,68px);font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--ok),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:#cfe;padding:6px 14px;border-radius:30px;border:1px solid #34d39955;background:#34d39912;margin-bottom:24px}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok);flex:none}
+.sitecard{background:linear-gradient(180deg,#112241,#0c182c);border:1px solid var(--line);border-radius:20px;padding:16px 16px 14px;box-shadow:0 40px 100px #000a,inset 0 1px 0 #ffffff0d;position:relative}
+.sitecard .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;font-weight:600;padding:2px 6px 0}
+.sitecard .hd .clk{font:700 15px var(--mono);color:var(--text);letter-spacing:0;background:#0a1424;border:1px solid var(--line);border-radius:7px;padding:2px 8px}
+#site{width:100%;height:auto;display:block;margin-top:6px}
+.sbar{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:#0a1424;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:6px}
+.sbar .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:600;line-height:1.2}
+.sbar .k b{display:block;font:800 22px var(--sans);color:var(--text);letter-spacing:-.01em;text-transform:none}
+.sbar .k b small{font-size:13px;color:var(--muted);font-weight:600}
+.mb{position:relative;height:12px;border-radius:6px;background:#16284a}
+.mb .f{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,#059669,var(--ok));width:90%}
+.mb .lim{position:absolute;top:-6px;bottom:-6px;width:3px;border-radius:2px;background:var(--warn);left:100%;transition:left .5s}
+.mb .lim:after{content:attr(data-l);position:absolute;top:-19px;left:50%;transform:translateX(-50%);font:700 11px var(--sans);color:var(--warn);white-space:nowrap}
+.st{font:700 14px var(--sans);color:var(--ok);white-space:nowrap;text-align:right}
+.facts{position:relative;z-index:1;margin-top:42px;padding:14px 18px;border:1px solid #22385e;border-radius:8px;background:#0d1a2f;color:#8fa3c2;font-size:12px}
+.facts div{background:var(--bg2);padding:24px 26px}
+.facts b{white-space:nowrap;display:block;font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-.02em}
+.facts span{color:var(--muted);font-size:15px}
+.facts .hr{display:flex;height:6px;border-radius:3px;overflow:hidden;margin:10px 0 12px;max-width:260px}
+.facts .hr i{background:var(--ok)}.facts .hr i+i{background:var(--warn)}
+/* site svg */
+.lb{fill:var(--text);font-weight:700}.sb{fill:var(--muted)}
+.trk{fill:none;stroke:#1b2d4d;stroke-linecap:round}
+.flw{fill:none;stroke-linecap:round}
+.spin{transform-box:fill-box;transform-origin:center}
+/* grids */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:52px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}
+.card p{color:#b9c8de;margin:10px 0 0;font-size:16px}
+.num{font:800 14px var(--mono);color:var(--ok);display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:10px;background:#34d39918;border:1px solid #34d39944;margin-bottom:18px}
+.step .num{color:var(--blue);background:#60a5fa18;border-color:#60a5fa44}
+.order{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.order li{display:flex;gap:10px;align-items:center;font-size:15px;color:#cfdbec}
+.order li i{width:10px;height:10px;border-radius:3px;flex:none}
+.src{font-size:13px;color:var(--faint);margin-top:28px}
+.ico{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--c) 14%,transparent);border:1px solid color-mix(in srgb,var(--c) 35%,transparent);color:var(--c);margin-bottom:18px}
+.ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* problem timeline */
+.yrs{background:linear-gradient(180deg,var(--panel),#0c182c);border:1px solid var(--line);border-radius:18px;padding:26px 26px 18px}
+.yrs .hd{font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;font-weight:600;margin-bottom:18px}
+.yr{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;margin-bottom:18px}
+.yr>span{font-size:14px;color:#cfdbec;font-weight:600;line-height:1.3}
+.yr .tr{position:relative;height:30px;border-radius:8px;background:repeating-linear-gradient(90deg,#16284a 0 1px,transparent 1px 10%)}
+.yr .bar{position:absolute;top:0;bottom:0;left:0;border-radius:8px;width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1);display:flex;align-items:center;padding:0 10px;font:700 13px var(--sans);white-space:nowrap;overflow:hidden}
+.yrs.in .bar{width:var(--w)}
+.yr .b1{background:linear-gradient(90deg,#1d4ed8,var(--blue));color:#eaf2ff}
+.yr .b2{background:linear-gradient(90deg,#b91c1c 0,var(--bad) 70%,#f8717140 100%);color:#fff1f1;transition-delay:.25s}
+.yr .b3{background:linear-gradient(90deg,#059669,var(--ok));color:#052016;transition-delay:.5s}
+.yr .gap{position:absolute;left:20%;right:0;top:-12px;height:8px;border:2px solid var(--warn);border-bottom:0;border-radius:6px 6px 0 0;opacity:0;transition:opacity .6s 1.5s}
+.yrs.in .gap{opacity:1}
+.yrs .ax{display:grid;grid-template-columns:150px 1fr;gap:14px;font:600 12px var(--mono);color:var(--faint)}
+.yrs .ax div{display:flex;justify-content:space-between}
+.yrs .note2{font-size:13.5px;color:var(--warn);margin:-6px 0 16px 164px;opacity:0;transition:opacity .6s 1.6s}
+.yrs.in .note2{opacity:1}
+/* map */
+.mapgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;margin-top:44px}
+.mapbox{position:relative;background:radial-gradient(70% 60% at 45% 55%,#13254399,transparent),var(--bg2);border:1px solid var(--line);border-radius:20px;padding:10px;overflow:hidden}
+.eumap{width:100%;height:auto;display:block}
+.eumap .land path{stroke:#0a1424;stroke-width:.8;stroke-linejoin:round}
+.eumap .c{fill:#1a3156}.eumap .o{fill:#122139}
+.eumap .dots circle{fill:#34d39940;stroke:var(--ok);stroke-width:1.4;transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .8s cubic-bezier(.2,1.4,.4,1) var(--d)}
+.eumap.in .dots circle{transform:scale(1)}
+.eumap .dots circle:hover{fill:#34d39977}
+.eumap .lbl text{fill:#dbe7f6;font-size:15px;font-weight:600;paint-order:stroke;stroke:#0a1424;stroke-width:4px;stroke-linejoin:round;opacity:0;transition:opacity .6s 1.2s}
+.eumap .lbl .v{font-size:17px;font-weight:800;fill:#ecfff6}
+.eumap.in .lbl text{opacity:1}
+.maptag{position:absolute;left:18px;top:16px;font-size:12.5px;color:var(--muted);background:#0a1424cc;border:1px solid var(--line);border-radius:20px;padding:5px 12px}
+.rank{display:grid;gap:9px}
+.rank .r{display:grid;grid-template-columns:104px 1fr 44px;gap:10px;align-items:center;font-size:15px}
+.rank .r span:first-child{color:#cfdbec}
+.rank .r i{display:block;height:10px;border-radius:5px;background:linear-gradient(90deg,#059669,var(--ok));width:var(--v)}
+.rank .r b{font:700 14px var(--mono);text-align:right}
+.rank .r.more span:first-child,.rank .r.more b{color:var(--muted)}.rank .r.more i{background:#2b4673}
+.total{display:flex;align-items:baseline;gap:12px;margin-bottom:20px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.total b{font-size:44px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,var(--ok),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.total span{color:var(--muted);font-size:15px;line-height:1.4}
+/* event strip */
+.evcard{margin-top:44px;background:linear-gradient(180deg,var(--panel),#0c182c);border:1px solid var(--line);border-radius:20px;padding:22px 22px 16px}
+.evcard .hd{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;font-weight:600}
+.evcard .hd .ro{font:700 14px var(--mono);color:var(--text);letter-spacing:0;text-transform:none}
+#ev{width:100%;height:auto;display:block;margin-top:8px}
+#ev .ax{fill:var(--faint);font-size:var(--ax,14px);font-weight:600}
+#ev .an{font-size:var(--an,16px);font-weight:700}
+.lg{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);margin-top:8px}
+.lg span{display:inline-flex;align-items:center;gap:7px}
+.lg i{display:inline-block;width:14px;height:10px;border-radius:3px;background:var(--c)}
+.lg i.ln{height:3px}.lg i.dl{height:0;border-top:3px dashed var(--c);background:none}
+/* two visuals */
+.vcard{background:linear-gradient(180deg,var(--panel),#0c182c);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column}
+.vcard svg{width:100%;height:auto;display:block;margin:6px 0 14px;background:#0a142480;border:1px solid #1b2d4d;border-radius:14px}
+.vcard p{color:#b9c8de;font-size:16px;margin:0}
+.vcard h3{margin-bottom:8px}
+/* rings */
+.rings{width:100%;max-width:440px;height:auto;display:block;margin:0 auto}
+.rings text{font-weight:700}
+/* compare */
+.cmp{margin-top:52px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.cmp .r{display:grid;grid-template-columns:1.4fr 1fr 1fr;border-top:1px solid var(--line)}
+.cmp .r:first-child{border:0;background:var(--panel2);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cmp .r>div{padding:16px 22px}.cmp .r>div:not(:first-child){border-left:1px solid var(--line)}
+.y{color:var(--ok);font-weight:600}.n{color:var(--muted)}.y:before{content:"✓  "}.n:before{content:"–  "}
+/* shots */
+.shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
+figure{margin:0}figure img{border-radius:14px;border:1px solid var(--line);box-shadow:0 24px 60px #0007;width:100%;height:auto}
+figcaption{margin-top:14px;color:var(--muted);font-size:15px}figcaption b{color:var(--text)}
+.cbig{margin-top:44px}
+.cons{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:32px;align-items:start}
+.frame{border-radius:14px;border:1px solid var(--line);background:#2b2b2b;box-shadow:0 30px 70px #0009;overflow:hidden}
+.frame .bar3{display:flex;gap:6px;padding:9px 12px;background:#1d1d1d;border-bottom:1px solid #3a3a3a}
+.frame .bar3 i{width:9px;height:9px;border-radius:50%;background:#4a4a4a}
+.frame img{border:0;border-radius:0;box-shadow:none}
+/* live */
+.live{margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;background:linear-gradient(180deg,#112241,#0c182c);border:1px solid var(--line);border-radius:20px;padding:24px}
+.live .hd{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;font-weight:600}
+.live .hd b{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok);animation:blink 1.6s infinite}
+.live.off .hd b{background:var(--faint);box-shadow:none;animation:none}
+@keyframes blink{50%{opacity:.35}}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.kv div{background:#0a1424;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kv small{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.kv b{font:800 24px var(--sans);letter-spacing:-.01em}
+.kv b small{display:inline;font-size:13px;letter-spacing:0;text-transform:none}
+#spark{width:100%;height:auto;display:block;background:#0a1424;border:1px solid var(--line);border-radius:12px}
+.live .cap{font-size:14px;color:var(--muted);margin:10px 0 0}
+/* phases */
+.weeks{display:flex;height:10px;border-radius:5px;overflow:hidden;margin-top:48px;gap:3px}
+.weeks i{background:var(--c);flex:var(--f)}
+.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:22px}
+.ph{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:14px;padding:22px}
+.ph small{font:600 13px var(--mono);color:var(--muted);display:block;margin-bottom:4px}
+.ph p{color:#b9c8de;font-size:15px;margin:8px 0 0}
+.ph .w{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.ph .w b{color:var(--c);font-weight:700}
+.ph .ico{margin-bottom:14px}
+.note{margin-top:32px;display:flex;gap:14px;align-items:center;padding:20px 24px;border-radius:14px;background:#34d39910;border:1px solid #34d39940;color:#d5f5e8}
+.note svg{flex:none;width:26px;height:26px;fill:none;stroke:var(--ok);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* contact */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+form{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;color:var(--muted);font-weight:500}
+input,select,textarea{font:inherit;font-size:16px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid #60a5fa88;border-color:var(--blue)}
+textarea{min-height:120px;resize:vertical}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#msg{font-size:15px;min-height:1.4em;margin:0}
+.team{display:grid;gap:22px;margin-top:28px}.team .person{display:flex;align-items:center;gap:16px;min-width:0}.team .person img{width:76px;height:76px;object-fit:cover;border-radius:50%;border:2px solid #284461;flex-shrink:0}.team .person-info{display:grid;gap:2px;min-width:0}.team b{font-size:18px;color:var(--text)}.team span{color:var(--muted);font-size:15px}.team .mail{margin-top:4px;font-size:clamp(16px,1.5vw,19px);overflow-wrap:anywhere}
+.mail{font:600 clamp(17px,1.7vw,22px) var(--sans);color:var(--ok);word-break:break-all;margin-top:22px;display:block}
+footer{border-top:1px solid #16284a;padding:36px 0;color:var(--faint);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media (max-width:1100px){.hero .top{grid-template-columns:1fr}.hero .top>div:first-child{max-width:760px}}
+@media (max-width:960px){
+ .contact,.split,.mapgrid,.live,.cons{grid-template-columns:minmax(0,1fr);gap:36px}.grid3,.shots{grid-template-columns:minmax(0,1fr)}
+ .phases{grid-template-columns:1fr 1fr}nav .links{display:none}nav .wrap{justify-content:space-between}
+ section{padding:76px 0}.hero{padding:48px 0 48px}
+}
+@media (max-width:640px){
+ body{font-size:16px}.wrap{padding:0 18px}.grid2,.facts,.row,.phases{grid-template-columns:1fr}.facts{margin-top:44px}
+ .cmp .r{grid-template-columns:1.2fr 1fr 1fr;font-size:14px}.cmp .r>div{padding:12px 10px}
+ .hero .cta{flex-direction:column}.hero .cta .btn{justify-content:center}nav .btn{display:none}
+ .sitecard{padding:10px 8px 10px;border-radius:16px;margin:0 -6px}.sitecard .hd{font-size:11px}
+ .sbar{grid-template-columns:auto 1fr;gap:10px 12px}.sbar .st{grid-column:1/-1;text-align:left}
+ .yr{grid-template-columns:1fr;gap:6px}.yr .gap{display:none}.yrs .ax{grid-template-columns:1fr}.yrs .ax>span{display:none}.yrs .note2{margin-left:0}
+ .yrs{padding:20px 18px 14px}
+ .eumap .lbl text{font-size:21px}.eumap .lbl .v{font-size:22px}
+ .evcard{padding:16px 12px 12px;margin-left:-6px;margin-right:-6px}
+ .vcard{padding:18px}.live{padding:18px}.kv b{font-size:21px}
+ .rank .r{grid-template-columns:96px 1fr 40px}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}*{animation:none!important;transition:none!important}
+ .rv{opacity:1;transform:none}.eumap .dots circle{transform:none}.eumap .lbl text,.yrs .gap,.yrs .note2{opacity:1}.yr .bar{width:var(--w)}
+}
+ .study-example{display:block;text-decoration:none;transition:transform .18s,border-color .18s,background .18s;background:linear-gradient(145deg,#142c3c,#101e32);min-height:195px}
+ .study-example:hover{transform:translateY(-3px);border-color:#34d39980;background:linear-gradient(145deg,#1a3b44,#112239)}
+ .study-example .tag{display:inline-block;font:700 11px var(--mono);color:#76e1c1;letter-spacing:.05em;padding:5px 9px;border-radius:7px;background:#34d39913;border:1px solid #34d39940;margin-bottom:16px}
+ .study-example h3{font-size:23px;line-height:1.22;margin-bottom:8px}
+ .study-example p{font-size:14px;line-height:1.5;color:#a9c0d0}
+ .ico{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;border-radius:12px;color:var(--ok);background:#34d39914;border:1px solid #34d39940}
+ .card>.ico{margin-bottom:16px}.card-top{display:flex;align-items:center;gap:14px}
+ .step-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.step-n{font:700 34px var(--mono);color:#22385e;line-height:1}
+ #how .grid3{position:relative}@media(min-width:900px){#how .step-card:not(:last-child):after{content:'';position:absolute;top:50px;right:-22px;width:20px;height:2px;background:#34d39966}#how .step-card{position:relative}}
+ #offers .offer-card{display:block;text-decoration:none;transition:transform .15s,border-color .15s}
+ #offers .offer-card:hover{transform:translateY(-2px);border-color:var(--ok)}
+ #offers .offer-card h3{margin:14px 0 8px}
+ #offers .offer-link{display:block;margin-top:18px;color:var(--ok);font-weight:700;font-size:14px}
+ #offers,#value{scroll-margin-top:84px}.audience-grid a{color:inherit;text-decoration:none}.audience-grid a:hover{color:var(--ok)}
+ .audience-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#regulatory{padding:72px 0;border-top:1px solid #16284a;background:#0d1a2f}#regulatory h2{font-size:clamp(28px,4vw,42px)}#regulatory .lead{max-width:900px;color:var(--muted)}#regulatory .src{max-width:900px;padding:14px;border-left:2px solid var(--warn);color:var(--muted);font-size:12px}#regulatory .src strong{color:var(--text)}#regulatory .src a{color:var(--blue)}@media(max-width:960px){.audience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.audience-grid{grid-template-columns:1fr}}
+#ask{padding:44px 0 8px}#ask h2{margin:.2em 0 .5em}
+.ask-box{display:flex;gap:12px;align-items:stretch;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px}
+.ask-box textarea{flex:1;min-height:56px;background:transparent;border:0;color:var(--text);font:inherit;font-size:17px;resize:vertical;padding:6px 8px}
+.ask-box textarea:focus{outline:2px solid var(--blue);outline-offset:2px;border-radius:8px}
+.ask-box .btn{align-self:center;white-space:nowrap;border:0;cursor:pointer;font-family:inherit}
+.ask-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ask-chip{border:1px solid var(--line);background:#16284a;color:var(--text);border-radius:999px;padding:7px 13px;font-size:14px;text-decoration:none}
+.ask-chip:hover{border-color:var(--ok);color:var(--ok)}
+.ask-note{color:var(--muted);font-size:13px;max-width:900px;margin-top:12px}.ask-note a{color:var(--muted)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:720px){.ask-box{flex-direction:column}.ask-box .btn{align-self:stretch;justify-content:center}}
+ </style><link rel="stylesheet" href="/gridpass-site/mobile-nav.css"><script src="/gridpass-site/mobile-nav.js" defer></script></head>
+<body>
+<nav class="site-nav" aria-label="Site header"><div class="wrap">
+ <a class="brand" href="/gridpass-site/" aria-label="GridPass home"><img class="brand-logo" src="/gridpass-site/img/gridpass-linkedin-logo.png?v=20261126" alt="" width="34" height="34" /><span class="brand-name">GridPass</span></a>
+ <div class="links" aria-label="Main navigation"><a href="/gridpass-site/#offers">Solutions</a><a href="/gridpass-site/#value">Who we help</a><a href="/gridpass-site/how-we-work/">How we work</a><a href="/gridpass-site/tools/">Resources</a></div>
+ <a class="btn p" href="/gridpass-site/get-your-gridpass/" aria-label="Request a free site capacity review">Free site review</a>
+ <details class="mobile-menu">
+  <summary aria-label="Toggle navigation menu">
+   <svg class="menu-open-icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+   <svg class="menu-close-icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19" /></svg>
+  </summary>
+  <div class="mobile-menu-panel" role="navigation" aria-label="Main navigation">
+   <a href="/gridpass-site/#offers">Solutions</a><a href="/gridpass-site/#value">Who we help</a><a href="/gridpass-site/how-we-work/">How we work</a><a href="/gridpass-site/tools/">Resources</a>
+  </div>
+ </details>
+</div></nav>
+
+<header class="hero"><div class="wrap top">
+ <div>
+  <div class="pill"><b></b>Free first review for European sites</div>
+  <h1>Need more grid capacity? Get your GridPass.</h1>
+  <p class="lead">GridPass helps factories and data centres plan additional usable power when their grid connection is constrained. Compare connection options, battery and flexible-load requirements, costs and next steps.</p>
+  <div class="cta"><a class="btn p" href="/gridpass-site/get-your-gridpass/">Request a site capacity review</a><a class="btn s" href="/gridpass-site/business-grid-access/">Explore grid access options</a></div>
+ </div>
+ <div class="sitecard" id="herocard">
+  <div class="hd"><span>Illustrative site model · grid event</span><span class="clk" id="hClk">16:00</span></div>
+  <svg id="site" viewBox="0 0 640 430" role="img" aria-labelledby="siteT">
+   <title id="siteT">Illustrative site model: a controller responds to an import limit using battery support, approved flexible loads and opt-in workloads, with process and tenant loads protected.</title>
+   <defs>
+    <linearGradient id="gA" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <linearGradient id="gG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity=".5"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#101c31"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1a2a45" stroke-width="3"/></pattern>
+   </defs>
+   <!-- operator link -->
+   <g transform="translate(26,28)">
+    <rect x="0" y="0" width="168" height="44" rx="22" fill="#14284a" stroke="#2b4673"/>
+    <g transform="translate(22,22)" stroke="#fbbf24" stroke-width="2" fill="none" stroke-linecap="round"><path d="M-6,-6 a9,9 0 0 1 0,12 M6,-6 a9,9 0 0 0 0,12 M-11,-10 a15,15 0 0 1 0,20 M11,-10 a15,15 0 0 0 0,20"/><circle r="2.2" fill="#fbbf24"/></g>
+    <text class="lb" x="44" y="28" font-size="15">Grid operator</text>
+   </g>
+   <path id="opPath" d="M194,50 C250,50 262,70 300,118" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="3 6" opacity=".55"/>
+   <circle id="opDot" r="6" fill="#fbbf24" opacity="0"/>
+   <g id="opMsg" opacity="0">
+    <rect x="196" y="64" width="96" height="26" rx="13" fill="#3a2a08" stroke="#fbbf24"/>
+    <text x="244" y="82" font-size="13" font-weight="800" fill="#fde68a" text-anchor="middle" id="opMsgT">Limit 12 MW</text>
+   </g>
+   <!-- tracks -->
+   <path class="trk" d="M84,262 H470" stroke-width="26"/>
+   <path class="trk" d="M470,262 V146 H486" stroke-width="20"/>
+   <path class="trk" d="M470,262 V334 H486" stroke-width="20"/>
+   <path class="trk" d="M298,262 V306" stroke-width="14"/>
+   <path class="trk" d="M404,262 V306" stroke-width="14"/>
+   <path class="flw" id="fGrid" d="M84,262 H470" stroke="#fbbf24"/>
+   <path class="flw" id="fA" d="M470,262 V146 H486" stroke="#fbbf24"/>
+   <path class="flw" id="fB" d="M470,262 V334 H486" stroke="#fbbf24"/>
+   <path class="flw" id="fBat" d="M298,306 V262" stroke="#34d399"/>
+   <path class="flw" id="fCool" d="M404,262 V306" stroke="#38bdf8"/>
+   <!-- pylon -->
+   <g stroke="#9fb3d1" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M24,400 L52,148 L80,400 M31,340 L73,340 M37,285 L67,285 M42,232 L62,232 M31,340 L67,285 M73,340 L37,285 M37,285 L62,232 M67,285 L42,232"/>
+    <path d="M16,178 H88 M24,200 H80 M52,148 V130"/>
+   </g>
+   <text class="lb" x="52" y="424" font-size="15" text-anchor="middle">Grid</text>
+   <!-- gauge -->
+   <g filter="url(#sh)"><rect id="gBox" x="100" y="168" width="150" height="190" rx="16" fill="#0f1d36" stroke="#2b4673" stroke-width="2"/></g>
+   <text class="sb" x="175" y="192" font-size="13" text-anchor="middle">Grid connection</text>
+   <path d="M128,262 A47,47 0 0 1 222,262" fill="none" stroke="#1b2d4d" stroke-width="14" stroke-linecap="round"/>
+   <path id="gArc" d="M128,262 A47,47 0 0 1 222,262" fill="none" stroke="#60a5fa" stroke-width="14" stroke-linecap="round" pathLength="100" stroke-dasharray="90 100"/>
+   <line id="gLim" x1="175" y1="200" x2="175" y2="220" stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round"/>
+   <text id="gNow" x="175" y="256" font-size="27" font-weight="800" text-anchor="middle" fill="#eaf0f8">18.4</text>
+   <text class="sb" x="175" y="276" font-size="12" text-anchor="middle">MW now</text>
+   <rect id="gLimBox" x="114" y="290" width="122" height="54" rx="10" fill="#16284a"/>
+   <text id="gLimT" x="175" y="312" font-size="13.5" text-anchor="middle" fill="#fbbf24" font-weight="700">Limit 20 MW</text>
+   <text id="gSt" x="175" y="333" font-size="14" text-anchor="middle" fill="#8fa3c2" font-weight="800">No limit now</text>
+   <!-- edge -->
+   <g filter="url(#sh)"><rect id="eBox" x="262" y="120" width="164" height="70" rx="14" fill="#13294d" stroke="#60a5fa" stroke-width="2.5"/></g>
+   <rect x="276" y="133" width="14" height="14" rx="3" fill="#60a5fa"/><circle id="eLed" cx="410" cy="140" r="5.5" fill="#34d399"/>
+   <circle id="eLedG" cx="410" cy="140" r="9" fill="#34d399" opacity=".4" filter="url(#glow)"/>
+   <text class="lb" x="344" y="161" font-size="17" text-anchor="middle">Edge controller</text>
+   <text class="sb" id="eSub" x="344" y="179" font-size="12.5" text-anchor="middle">watching every second</text>
+   <g stroke="#60a5fa" stroke-width="1.4" stroke-dasharray="2 5" fill="none" opacity=".5"><path d="M298,190 V250"/><path d="M404,190 V250"/><path d="M426,150 H458 V140"/><path d="M262,160 H250"/></g>
+   <!-- battery -->
+   <g filter="url(#sh)"><rect x="254" y="306" width="90" height="112" rx="12" fill="#0f1d36" stroke="#2b4673" stroke-width="2"/></g>
+   <text class="lb" x="299" y="326" font-size="13.5" text-anchor="middle">Battery</text>
+   <rect x="280" y="338" width="38" height="56" rx="5" fill="none" stroke="#9fb3d1" stroke-width="2.4"/><rect x="292" y="333" width="14" height="5" rx="2" fill="#9fb3d1"/>
+   <rect id="bFill" x="283" y="341" width="32" height="50" rx="3" fill="#34d399"/>
+   <text id="bPct" x="299" y="371" font-size="13" font-weight="800" text-anchor="middle" fill="#fff" stroke="#06101f" stroke-width="3.5" paint-order="stroke">80%</text>
+   <text id="bTxt" x="299" y="410" font-size="11" text-anchor="middle" fill="#8fa3c2">standby</text>
+   <!-- cooling -->
+   <g filter="url(#sh)"><rect x="352" y="306" width="104" height="112" rx="12" fill="#0f1d36" stroke="#2b4673" stroke-width="2"/></g>
+   <text class="lb" x="404" y="326" font-size="13.5" text-anchor="middle">Flexible site loads</text>
+   <g id="fans"></g>
+   <text id="cTxt" x="404" y="410" font-size="11" text-anchor="middle" fill="#8fa3c2">normal</text>
+   <!-- hall A -->
+   <g filter="url(#sh)"><rect x="486" y="30" width="146" height="216" rx="14" fill="#0f1d36" stroke="#2b4673" stroke-width="2"/></g>
+   <text class="lb" x="500" y="54" font-size="14">Opt-in workload</text>
+   <g id="jobs"></g>
+   <g font-size="11" fill="#8fa3c2"><rect x="498" y="208" width="9" height="9" rx="2" fill="#34d399"/><text x="511" y="216.5">inference</text><rect x="566" y="208" width="9" height="9" rx="2" fill="#60a5fa"/><text x="579" y="216.5">training</text></g>
+   <text id="aTxt" x="559" y="236" font-size="12" text-anchor="middle" fill="#8fa3c2" font-weight="600">opt-in work: full setting</text>
+   <!-- hall B -->
+   <g filter="url(#sh)"><rect x="486" y="262" width="146" height="156" rx="14" fill="url(#hatch)" stroke="#5b6f92" stroke-width="2" stroke-dasharray="7 5"/></g>
+   <text class="lb" x="500" y="286" font-size="14">Protected loads</text>
+   <g id="lock" transform="translate(500,298)"><circle id="lockG" cx="11" cy="16" r="15" fill="#fbbf24" opacity="0" filter="url(#glow)"/><rect x="0" y="12" width="22" height="18" rx="3.5" fill="#fbbf24"/><path d="M4.5,12 v-4.5 a6.5,6.5 0 0 1 13,0 V12" fill="none" stroke="#fbbf24" stroke-width="3.2"/></g>
+   <text x="530" y="314" font-size="14" font-weight="800" fill="#fde68a">Protected</text>
+   <text class="sb" x="530" y="329" font-size="10.5">process or tenant loads</text>
+   <g id="racks"></g>
+  </svg>
+  <div class="sbar">
+   <div class="k">Grid draw<b><span id="sNow">18.4</span> <small>MW</small></b></div>
+   <div class="mb" aria-hidden="true"><div class="f" id="sF"></div><div class="lim" id="sL" data-l="limit 20"></div></div>
+   <div class="st" id="sSt" style="color:var(--muted)">Full 20 MW available</div>
+  </div>
+ </div>
+</div>
+</header>
+
+<section id="ask" aria-labelledby="ask-h"><div class="wrap">
+ <p class="eyebrow">GridPass Studio · free · no account</p>
+ <h2 id="ask-h">What data centre do you want to build?</h2>
+ <form class="ask-box" action="/gridpass-site/studio/" method="get" role="search">
+  <label class="sr-only" for="ask-q">Describe your data centre, grid connection and on-site power</label>
+  <textarea id="ask-q" name="q" rows="2" maxlength="2000" required placeholder="e.g. 40 MW AI data centre, 25 MW firm grid connection, 10 MW of solar and a battery"></textarea>
+  <button class="btn p" type="submit" data-cta="ask-submit">Design and simulate →</button>
+ </form>
+ <div class="ask-chips" aria-label="Starting points"><a class="ask-chip" href="/gridpass-site/studio/?q=Build%20me%20a%2040%20MW%20AI%20data%20centre%20with%20a%2025%20MW%20firm%20connection%20and%20flexible%20access" data-template="ai_campus_flexible" data-cta="ask-template-ai_campus_flexible">AI data centre on a flexible connection</a><a class="ask-chip" href="/gridpass-site/studio/?q=30%20MW%20data%20centre%20with%20a%2020%20MW%20firm%20connection%20and%2015%20MW%20of%20on-site%20solar" data-template="data_centre_solar" data-cta="ask-template-data_centre_solar">Data centre with solar power</a><a class="ask-chip" href="/gridpass-site/studio/?q=30%20MW%20data%20centre%20with%20a%2020%20MW%20firm%20connection%20and%2020%20MW%20of%20wind" data-template="data_centre_wind" data-cta="ask-template-data_centre_wind">Data centre with wind power</a><a class="ask-chip" href="/gridpass-site/studio/?q=40%20MW%20data%20centre%20with%20a%2025%20MW%20firm%20connection%20and%2010%20MW%20of%20gas%20generators" data-template="data_centre_gas" data-cta="ask-template-data_centre_gas">Data centre with gas generators</a><a class="ask-chip" href="/gridpass-site/studio/?q=What%20BESS%20would%20I%20need%20for%20a%20four-hour%20restriction%20on%20a%2020%20MW%20site%20with%2012%20MW%20firm%3F" data-template="battery_sizing" data-cta="ask-template-battery_sizing">Battery for a 4-hour grid restriction</a><a class="ask-chip" href="/gridpass-site/studio/?q=Compare%20GPU%20capping%20to%20battery-only%20for%20a%2020%20MW%20site%20with%2012%20MW%20firm" data-template="gpu_vs_battery" data-cta="ask-template-gpu_vs_battery">GPU power control or a battery?</a><a class="ask-chip" href="/gridpass-site/studio/?q=50%20MW%20AI%20campus%20with%2030%20MW%20firm%2C%2010%20MW%20solar%2C%2010%20MW%20wind%20and%20an%208%20MW%20/%2032%20MWh%20battery" data-template="hybrid_campus" data-cta="ask-template-hybrid_campus">Hybrid campus: solar, wind and battery</a><a class="ask-chip" href="/gridpass-site/studio/?q=Factory%20with%206%20MW%20demand%20and%20a%204%20MW%20firm%20connection%3A%20how%20can%20we%20use%20energy%20better%3F" data-template="factory_energy" data-cta="ask-template-factory_energy">Factory energy optimisation (next)</a></div>
+ <p class="ask-note">You get a simulated 3D concept twin, an option comparison and a feasibility brief, then you can request a quote. GridPass stores what you type (emails and phone numbers removed) to improve the tool and understand demand; please do not enter personal or confidential data. <a href="/gridpass-site/privacy">Privacy</a> · Also available in ChatGPT and Claude: <a href="/gridpass-site/agents/">agent interface</a>.</p>
+</div></section>
+
+<section id="offers"><div class="wrap">
+ <p class="eyebrow">Site capacity assessments</p>
+ <h2>Choose the route that fits your site</h2>
+ <div class="grid3">
+  <a class="card offer-card" href="/gridpass-site/business-grid-access/"><span class="card-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M6 8h12"/><path d="M8 13h8"/><path d="M12 3l-5 18"/><path d="M12 3l5 18"/></svg></span><span class="tag">GRID ACCESS</span></span><h3>Get more capacity</h3><p>Compare connection routes, capacity constraints and expansion costs. Get an operator brief and a recommended next step.</p><span class="offer-link">Explore grid access →</span></a>
+  <a class="card offer-card" href="/gridpass-site/energy-optimisation/"><span class="card-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M5 8h14"/><path d="M5 8l-2 6h4z"/><path d="M19 8l-2 6h4z"/><path d="M8 20h8"/></svg></span><span class="tag">EXISTING CONNECTION</span></span><h3>Use your existing connection</h3><p>Assess demand peaks, battery requirements and flexible loads. Compare the cost and operating impact of supporting your expansion.</p><span class="offer-link">Explore existing capacity →</span></a>
+  <a class="card offer-card" href="/gridpass-site/on-site-power/"><span class="card-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg></span><span class="tag">ON-SITE POWER</span></span><h3>Assess on-site power</h3><p>Compare gas engines, turbines and batteries against your power gap. Review fuel, permits, supplier options and costs.</p><span class="offer-link">Explore on-site power →</span></a>
+ </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+ <h2>How it works</h2>
+ <div class="grid3">
+  <div class="card step-card"><div class="step-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><rect x="6" y="11" width="3" height="6"/><rect x="11" y="7" width="3" height="10"/><rect x="16" y="13" width="3" height="4"/></svg></span><span class="step-n">01</span></div><h3>1. Assess your site</h3><p>We model your demand against connection terms and site priorities. You get a capacity assessment, relevant power options and a clear next step.</p></div>
+  <div class="card step-card"><div class="step-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14M5 12h14M5 18h14"/><circle cx="9" cy="6" r="2" fill="#101e35"/><circle cx="15" cy="12" r="2" fill="#101e35"/><circle cx="8" cy="18" r="2" fill="#101e35"/></svg></span><span class="step-n">02</span></div><h3>2. Plan the response</h3><p>Define battery requirements, load priorities and operating limits for your team to review.</p></div>
+  <div class="card step-card"><div class="step-top"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4"/><path d="M10 14l2 2 4-4"/></svg></span><span class="step-n">03</span></div><h3>3. Validate on site</h3><p>A separately scoped pilot measures import, asset actions and recovery against agreed acceptance criteria. You get an event report for the next decision.</p></div>
+ </div>
+</div></section>
+
+<section id="value"><div class="wrap">
+ <h2>Who it is for</h2>
+ <div class="grid3 audience-grid">
+  <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M8 7l3 9M16 7l-3 9M8.200 6h7.600"/></svg></span><h3><a href="/gridpass-site/grid-operators/">Grid operators</a></h3><p>Define site response and acceptance criteria for flexible connection agreements.</p></div>
+  <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="6" rx="1.5"/><rect x="4" y="14" width="16" height="6" rx="1.5"/><path d="M8 7h.01M8 17h.01M12 7h4M12 17h4"/></svg></span><h3><a href="/gridpass-site/data-centre-flexibility/">Data-centre teams</a></h3><p>Plan flexible capacity, battery support and staged expansion around your connection terms.</p></div>
+  <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V10l6 4v-4l6 4V5h4v15z"/><path d="M7 17h2M13 17h2"/></svg></span><h3><a href="/gridpass-site/industry/">Factory teams</a></h3><p>Assess capacity and energy costs while keeping production priorities at the centre of the plan.</p></div>
+ </div>
+</div></section>
+
+<section id="replay"><div class="wrap">
+ <h2>See the load-balancing model</h2>
+ <p class="lead">Try a software simulation for an AI data centre or a factory. Lower the import ceiling, raise it to allow optional battery charging, and inspect the site response.</p>
+ <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a class="btn p" href="/gridpass-site/studio/">Design your flexible data centre</a><a class="btn s" href="/gridpass-site/c/example-colocation-10mw">View a modelled site study</a><a class="btn s" href="/gridpass-site/replay/">Replay real demand data</a><a class="btn s" href="/gridpass-site/dispatch/">Open interactive simulation</a><a class="btn s" href="/gridpass-site/load-balancing/">Load balancing service</a></div>
+ <div class="grid3" aria-label="Illustrative site case studies">
+  <a class="card study-example" href="/gridpass-site/c/example-colocation-10mw"><span class="tag">ILLUSTRATIVE MODEL</span><h3>10 MW colocation</h3><p>Test a 2 MW reduction, a two-hour grid event and the value of earlier capacity.</p></a>
+  <a class="card study-example" href="/gridpass-site/c/example-ai-campus-23mw"><span class="tag">ILLUSTRATIVE MODEL</span><h3>23 MW AI campus</h3><p>See the battery and controller concept for an AI campus with conditional grid access.</p></a>
+  <a class="card study-example" href="/gridpass-site/c/example-hyperscale-48mw"><span class="tag">ILLUSTRATIVE MODEL</span><h3>48 MW data-centre scenario</h3><p>Explore a larger grid-curtailment case using modelled site flexibility and battery support.</p></a>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+ <div>
+  <p class="eyebrow">Contact</p>
+  <h2>Start with your site.</h2>
+  <p class="lead">Send your location, current capacity, planned power need and target date. We will identify the right first review and the information needed to move forward.</p>
+  <div class="team">
+   <div class="person"><img src="/gridpass-site/img/team/andrii.webp" alt="Andrii Shylenko" width="76" height="76" loading="lazy" decoding="async"><div class="person-info"><b>Andrii Shylenko</b><span>Co-founder · controls and embedded systems</span><a class="mail" href="mailto:andrii@gridpass.eu">andrii@gridpass.eu</a></div></div>
+   <div class="person"><img src="/gridpass-site/img/team/simon.webp" alt="Simon Barczi" width="76" height="76" loading="lazy" decoding="async"><div class="person-info"><b>Simon Barczi</b><span>Co-founder · energy markets and grid economics</span><a class="mail" href="mailto:simon@gridpass.eu">simon@gridpass.eu</a></div></div>
+  </div>
+  <p style="margin-top:22px"><a class="btn s" href="/gridpass-site/meet">Book a 30-minute call</a></p>
+ </div>
+ <form id="f" novalidate>
+  <div class="row"><label>Name<input name="name" required maxlength="120" autocomplete="name"></label><label>Work email<input name="email" type="email" required maxlength="200" autocomplete="email"></label></div>
+  <div class="row"><label>Company<input name="company" maxlength="160" autocomplete="organization"></label>
+   <label>I am a…<select name="role"><option value="industry">Factory / industrial operator</option><option value="developer">Data-centre developer</option><option value="colocation">Colocation operator</option><option value="grid">Grid operator</option><option value="tenant">AI company / tenant</option><option value="investor">Investor</option><option value="other">Other</option></select></label></div>
+  <label>Your site or question<textarea name="message" maxlength="4000" placeholder="Site location, current capacity, required MW, target date and the decision you need to make."></textarea></label>
+  <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+  <input type="hidden" name="utm"><input type="hidden" name="ref">
+  <p class="src" style="margin:0">We use your details only to reply to you. See our <a href="/gridpass-site/privacy">privacy notice</a>.</p>
+  <button class="btn p" type="submit" style="justify-content:center;cursor:pointer">Request a site capacity review</button>
+  <p id="msg" role="status"></p>
+ </form>
+</div></section>
+
+<section id="regulatory"><div class="wrap"><p class="eyebrow">Connection planning</p><h2>Plan the controls your connection needs.</h2><p class="lead">We translate connection conditions into a site control concept, measurement plan and acceptance steps. Your network operator confirms the connection terms, and the project plan records the applicable certification requirements.</p><p class="src">The EU framework for flexible connection agreements includes certified power control under Article 6a. <a href="https://eur-lex.europa.eu/eli/dir/2024/1711/oj/eng" target="_blank" rel="noopener noreferrer">Directive (EU) 2024/1711, Article 6a ↗</a></p><p><a class="btn s" href="/gridpass-site/europe-flexible-grid-connections/">Compare connection routes across Europe →</a></p></div></section>
+<footer><div class="wrap"><span>© 2026 GridPass</span><span><a href="/gridpass-site/energy-optimisation/">Existing capacity</a> · <a href="/gridpass-site/site-power-feasibility/">Site power</a> · <a href="/gridpass-site/industry/">Factories</a> · <a href="/gridpass-site/grid-operators/">Grid operators</a> · <a href="/gridpass-site/load-balancing/">Load balancing</a> · <a href="/gridpass-site/data-centre-flexibility/">Data centres</a> · <a href="/gridpass-site/on-site-power/">On-site power</a> · <a href="/gridpass-site/business-grid-access/">Business grid access</a> · <a href="/gridpass-site/studio/">Data centre studio</a> · <a href="/gridpass-site/dispatch/">Interactive simulation</a> · <a href="/gridpass-site/meet">Book a call</a> · <a href="/gridpass-site/how-we-work/">How we work</a> · <a href="/gridpass-site/tools/">Tools</a> · <a href="/gridpass-site/europe-flexible-grid-connections/">Europe map</a> · <a href="/gridpass-site/glossary/">Glossary</a> · <a href="/gridpass-site/blog/">Blog</a> · <a href="/gridpass-site/brand-assets/">Brand assets</a> · <a href="mailto:andrii@gridpass.eu?subject=GridPass%20investor%20enquiry">Investors</a> · <a href="/gridpass-site/privacy">Privacy</a> · <a href="/gridpass-site/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="/gridpass-site/de/" hreflang="de" lang="de">Deutsch</a> · <a href="https://www.instagram.com/gridpass_energy/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://www.youtube.com/@gridpass_energy" target="_blank" rel="noopener noreferrer">YouTube</a></span></div></footer>
+<script>
+const f=document.getElementById('f'),m=document.getElementById('msg');
+f.addEventListener('submit',async e=>{e.preventDefault();
+ f.utm.value=[...new URLSearchParams(location.search)].filter(([k])=>k.startsWith('utm_')).map(([k,v])=>k+'='+v).join('&').slice(0,300);f.ref.value=document.referrer.slice(0,300);const d=Object.fromEntries(new FormData(f));
+ if(!d.name.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){m.style.color='var(--warn)';m.textContent='Please add your name and a valid email.';return}
+ const b=f.querySelector('button');b.disabled=true;m.style.color='var(--muted)';m.textContent='Sending…';
+ try{const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+  const j=await r.json().catch(()=>({}));
+  if(r.ok){f.reset();m.style.color='var(--ok)';m.textContent="Thank you, we'll be in touch within two working days."}
+  else{m.style.color='var(--warn)';m.textContent=(j.detail||'Something went wrong.')+' You can also email us directly.'}}
+ catch{m.style.color='var(--warn)';m.textContent='Network error. Please email us directly.'}
+ b.disabled=false});
+</script>
+<script>
+(()=>{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
+const el=(t,a,p,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p&&p.appendChild(e);return e};
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), lerp=(a,b,t)=>a+(b-a)*t, f1=v=>v.toFixed(1);
+const hhmm=m=>String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(Math.floor(m%60)).padStart(2,'0');
+/* visibility: run each animation only while on screen */
+const seen=new Map(), io=new IntersectionObserver(es=>es.forEach(e=>{seen.set(e.target,e.isIntersecting);if(e.isIntersecting)e.target.classList.add('in')}),{rootMargin:'60px'});
+const watch=e=>{if(e){seen.set(e,false);io.observe(e)}return e}, on=e=>seen.get(e);
+document.querySelectorAll('.rv').forEach(watch);
+
+/* ---------- hero: site reacting to a grid event ---------- */
+const T=18, E0=4.5, E1=13.5;
+function model(s){
+ const k=s<E0?0:s<E1?clamp((s-E0)/.45):clamp(1-(s-E1)/.8);
+ const want=18.3+.45*Math.sin(s*.8)+.22*Math.sin(s*2.1+1);
+ const lim=s>=E0&&s<E1?12:20, tgt=11.72+.06*Math.sin(s*4.3);
+ const need=Math.max(0,want-tgt)*k, ba=Math.min(need,3), co=Math.min(Math.max(0,need-ba),1.3), tr=Math.max(0,need-ba-co);
+ const chg=s>E1+.9?.8:0;
+ const soc=s<E0?.8:s<E1?.8-.34*(s-E0)/(E1-E0):.46+.34*(s-E1)/(T-E1);
+ return {k,want,lim,grid:want-need+chg,tr,co,ba,chg,soc,clock:16*60+s/T*240};
+}
+const hero=$('herocard');watch(hero);
+const JOB=[['Protected',1],['Opt-in',0],['Opt-in',0],['Opt-in',0]];
+(function build(){
+ const g=$('jobs');
+ JOB.forEach(([n,inf],i)=>{const x=498+i*33;
+  el('rect',{x,y:68,width:26,height:132,rx:5,fill:'#0a1424',stroke:'#2b4673','stroke-width':1.2},g);
+  el('rect',{id:'jb'+i,x:x+2.5,y:70.5,width:21,height:127,rx:3.5,fill:inf?'url(#gG)':'url(#gA)'},g);
+ });
+ const r=$('racks');
+ for(let c=0;c<4;c++)for(let w=0;w<3;w++)el('rect',{x:502+c*31,y:344+w*20,width:24,height:13,rx:2,fill:'#2b3d5c',stroke:'#3b5175','stroke-width':1},r);
+ const fg=$('fans');
+ [[386,350],[422,350],[404,382]].forEach(([cx,cy],i)=>{
+  el('circle',{cx,cy,r:14,fill:'#0a1424',stroke:'#9fb3d1','stroke-width':1.8},fg);
+  const b=el('g',{id:'fan'+i,class:'spin'},fg);
+  for(let k=0;k<3;k++)el('ellipse',{cx,cy:cy-6.5,rx:3.8,ry:6.5,fill:'#38bdf8',transform:`rotate(${k*120} ${cx} ${cy})`},b);
+ });
+})();
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const OK='#34d399',WARN='#fbbf24',MUTED='#8fa3c2',BLUE='#60a5fa';
+const off={g:0,a:0,b:0,bat:0,c:0}; let fanA=0, prevS=-1;
+const opPath=$('opPath'), opLen=opPath.getTotalLength();
+function drawHero(s,dt){
+ const M=model(s), lim=M.lim, ev=lim<20;
+ $('hClk').textContent=hhmm(M.clock);
+ // gauge
+ $('gArc').setAttribute('stroke-dasharray',`${M.grid/20*100} 100`);
+ $('gArc').setAttribute('stroke',ev?OK:BLUE);
+ const a=Math.PI*(1-lim/20), cx=175, cy=262;
+ $('gLim').setAttribute('x1',cx+36*Math.cos(a));$('gLim').setAttribute('y1',cy-36*Math.sin(a));
+ $('gLim').setAttribute('x2',cx+58*Math.cos(a));$('gLim').setAttribute('y2',cy-58*Math.sin(a));
+ $('gNow').textContent=f1(M.grid);
+ $('gLimT').textContent=`Limit ${lim} MW`;
+ $('gSt').textContent=ev?'Under the limit':'No limit now'; $('gSt').setAttribute('fill',ev?OK:MUTED);
+ $('gLimBox').setAttribute('fill',ev?'#10301f':'#16284a'); $('gBox').setAttribute('stroke',ev?'#34d39999':'#2b4673');
+ // operator message: sent at 2.4 s, arrives 3.6 s; lift sent at E1-1
+ const sendA=2.4, sendB=E1-1.1;
+ const pa=clamp((s-sendA)/1.2), pb=clamp((s-sendB)/1.0);
+ const p=s<sendB?pa:pb, flying=(s>sendA&&s<sendA+1.2)||(s>sendB&&s<sendB+1.0);
+ const pt=opPath.getPointAtLength(p*opLen);
+ $('opDot').setAttribute('cx',pt.x);$('opDot').setAttribute('cy',pt.y);$('opDot').setAttribute('opacity',flying?1:0);
+ $('opMsg').setAttribute('opacity',(s>sendA&&s<E0+1.5)||(s>sendB&&s<E1+1)?1:0);
+ $('opMsgT').textContent=s>sendB?'Back to 20 MW':'Limit 12 MW';
+ // edge
+ const ack=s>sendA+1.2&&s<E0;
+ $('eSub').textContent=ack?'limit received, preparing':ev?'holding 12 MW':'watching every second';
+ $('eBox').setAttribute('stroke',ev||ack?OK:BLUE);
+ // battery
+ const bh=50*M.soc; $('bFill').setAttribute('height',bh);$('bFill').setAttribute('y',341+50-bh);
+ $('bPct').textContent=Math.round(M.soc*100)+'%';
+ $('bTxt').textContent=M.ba>.1?`helping ${f1(M.ba)} MW`:M.chg?'recharging':'standby';
+ $('bTxt').setAttribute('fill',M.ba>.1?OK:MUTED);
+ $('cTxt').textContent=M.co>.1?`reduced by ${f1(M.co)} MW`:'normal';
+ $('cTxt').setAttribute('fill',M.co>.1?'#7dd3fc':MUTED);
+ // jobs
+ const cut=[0,.13,.17,.12];
+ JOB.forEach((j,i)=>{const h=127*(1-cut[i]*M.k*(1+.15*Math.sin(s*3+i)));const r=$('jb'+i);r.setAttribute('height',h);r.setAttribute('y',70.5+127-h)});
+ $('aTxt').textContent=M.tr>.1?`opt-in work: ${Math.round(M.k*14)}% reduced`:'opt-in work: full setting';
+ $('aTxt').setAttribute('fill',M.tr>.1?WARN:MUTED);
+ $('lockG').setAttribute('opacity',ev?.35+.25*Math.sin(s*4):0);
+ // status bar
+ $('sNow').textContent=f1(M.grid); $('sF').style.width=(M.grid/20*100)+'%';
+ $('sL').style.left=`calc(${lim/20*100}% - 1.5px)`; $('sL').dataset.l='limit '+lim;
+ $('sSt').textContent=ev?`Under the ${lim} MW limit`:'Full 20 MW available'; $('sSt').style.color=ev?OK:MUTED;
+ // flows
+ const set=(id,key,mw,max,dir=1)=>{const pth=$(id),v=Math.abs(mw),w=v<.05?0:2.5+v/max*7;
+  pth.setAttribute('stroke-width',w);pth.setAttribute('stroke-dasharray',w?`.1 ${w+9}`:'0 100');
+  off[key]-=dir*dt*(18+v*5);pth.setAttribute('stroke-dashoffset',off[key])};
+ const itA=10*(1-.14*M.k), itB=5;
+ set('fGrid','g',M.grid,20); set('fA','a',itA,12); set('fB','b',itB,12); set('fCool','c',3.1-M.co,5);
+ set('fBat','bat',M.ba-M.chg,6,M.ba>=M.chg?1:-1); $('fBat').setAttribute('stroke',M.ba>.05?OK:BLUE);
+ fanA+=dt*(240-120*M.k); for(let i=0;i<3;i++)$('fan'+i).style.transform=`rotate(${fanA+i*40}deg)`;
+}
+
+/* ---------- main loop (hero only) ---------- */
+let last=performance.now(), hs=RM?9:0;
+function frame(now){const dt=Math.min(.1,(now-last)/1000);last=now;
+ if(!document.hidden&&(on(hero)||prevS<0)){hs=RM?9:(hs+dt)%T; drawHero(hs,RM?0:dt); prevS=hs}
+ if(!RM)requestAnimationFrame(frame);
+}
+if(RM)drawHero(9,0); else requestAnimationFrame(frame);
+})();
+</script>
+<script src="/gridpass-site/talk-to-us.js?v=1" defer></script>
+<script>
+// Preserve inbound campaign attribution when a visitor opens the GridPass review form.
+(() => {
+  const incoming = new URLSearchParams(location.search);
+  const campaign = new URLSearchParams();
+  for (const key of ['utm_source', 'utm_medium', 'utm_campaign']) {
+    if (incoming.has(key)) campaign.set(key, incoming.get(key).slice(0, 100));
+  }
+  if (!campaign.size) return;
+  for (const link of document.querySelectorAll('a[href="/gridpass-site/get-your-gridpass/"]')) {
+    link.href = '/get-your-gridpass/?' + campaign.toString();
+  }
+})();
+</script>
+<script src="/gridpass-site/gp-telemetry.js?v=1" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6ed43d34957a49fcb90ec8e43f7db523"}'></script>
+</body></html>
+

@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GridPass business case explorer</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Interactive illustrative GridPass business case for 2027–2031.">
+<link rel="icon" href="/gridpass-site/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1F33; --deep:#07172A; --rule:#23405E; --rule-soft:#183048;
+  --mist:#A9BCCF; --paper:#F2F5F7; --lime:#C8F23C; --lime-dim:rgba(200,242,60,.16);
+  --warn:#FF8A7A;
+  --font:"Manrope","Segoe UI",system-ui,-apple-system,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:auto}
+body{
+  font-family:var(--font); color:var(--paper); background:var(--navy);
+  background-image:radial-gradient(rgba(169,188,207,.10) 1px,transparent 1px);
+  background-size:22px 22px; font-feature-settings:"tnum" 1,"lnum" 1;
+  line-height:1.5; -webkit-font-smoothing:antialiased;
+  padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0);
+}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 24px 40px}
+header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between;padding-bottom:22px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:48px;height:48px;border-radius:12px;display:block}
+.brand h1{margin:0;font-size:1.55rem;font-weight:800;letter-spacing:-.01em;line-height:1.1}
+.brand p{margin:2px 0 0;color:var(--mist);font-size:.92rem}
+.cases{display:flex;border:1px solid var(--rule);border-radius:999px;padding:3px;gap:2px}
+.cases button{font:inherit;font-weight:600;font-size:.9rem;color:var(--mist);background:none;border:0;border-radius:999px;padding:8px 16px;cursor:pointer}
+.cases button[aria-pressed="true"]{background:var(--lime);color:var(--navy)}
+.cases button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.custom-note{color:var(--mist);font-size:.82rem;min-height:1.2em;margin-top:6px;text-align:right}
+main{display:grid;grid-template-columns:330px minmax(0,1fr);gap:28px;margin-top:24px;align-items:start}
+aside{position:sticky;top:16px;background:var(--deep);border:1px solid var(--rule-soft);border-radius:16px;padding:6px 18px 14px}
+details{border-bottom:1px solid var(--rule-soft)}
+details:last-of-type{border-bottom:0}
+summary{cursor:pointer;list-style:none;padding:14px 0;font-weight:700;font-size:.98rem;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--mist);font-weight:500}
+details[open] summary::after{content:"\2212"}
+.ctl{padding:0 0 14px}
+.ctl label{display:flex;justify-content:space-between;gap:10px;font-size:.88rem;color:var(--mist);margin-bottom:4px}
+.ctl output{color:var(--paper);font-weight:700;white-space:nowrap}
+.ctl small{display:block;color:#7E93A8;font-size:.76rem;margin-top:2px;line-height:1.35}
+input[type=range]{width:100%;accent-color:var(--lime);height:22px;margin:0}
+.reset{font:inherit;font-size:.85rem;color:var(--mist);background:none;border:1px solid var(--rule);border-radius:999px;padding:6px 14px;margin:6px 0 4px;cursor:pointer}
+.reset:hover{color:var(--paper);border-color:var(--mist)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.kpi{padding:14px 16px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.kpi span{display:block;color:var(--mist);font-size:.84rem}
+.kpi strong{display:block;font-size:1.75rem;font-weight:800;letter-spacing:-.01em;line-height:1.2;margin-top:2px}
+.kpi em{font-style:normal;color:#7E93A8;font-size:.78rem}
+.kpi.neg strong{color:var(--warn)}
+.panel{margin-top:26px}
+.panel h2{font-size:1.15rem;font-weight:800;margin:0 0 4px}
+.panel .lead{color:var(--mist);font-size:.9rem;margin:0 0 12px;max-width:70ch}
+.chart{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.84rem;color:var(--mist);margin-top:6px}
+.legend i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:-1px;border:1px solid var(--paper)}
+.tbl-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--rule-soft);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;color:var(--mist);font-weight:500}
+thead th{color:var(--mist);font-weight:600;border-bottom:1px solid var(--rule)}
+tr.strong td{font-weight:700;color:var(--paper)}
+td.neg,tr.strong td.neg{color:var(--warn)}
+.funnel{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.step{padding:14px 16px;border-right:1px solid var(--rule);position:relative}
+.step:last-child{border-right:0;background:var(--lime-dim)}
+.step span{color:var(--mist);font-size:.82rem;display:block}
+.step strong{font-size:1.35rem;font-weight:800;display:block;margin:2px 0}
+.step p{margin:0;color:#7E93A8;font-size:.76rem;line-height:1.35}
+.bar{height:4px;background:var(--rule);margin-top:10px;border-radius:2px;overflow:hidden}
+.bar b{display:block;height:100%;background:var(--lime)}
+.dcshare{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.dcshare div{padding:14px 16px;border-right:1px solid var(--rule)}
+.dcshare div:last-child{border-right:0}
+.dcshare span{display:block;color:var(--mist);font-size:.82rem}
+.dcshare strong{display:block;font-size:1.35rem;font-weight:800;margin:2px 0}
+.dcshare p{margin:0;color:#7E93A8;font-size:.76rem;line-height:1.35}
+@media (max-width:900px){.dcshare{grid-template-columns:1fr}.dcshare div{border-right:0;border-bottom:1px solid var(--rule)}.dcshare div:last-child{border-bottom:0}}
+.notes{margin-top:28px;padding-top:16px;border-top:1px solid var(--rule);color:#7E93A8;font-size:.8rem;max-width:90ch}
+.notes p{margin:0 0 6px}
+@media (max-width:900px){
+  main{grid-template-columns:minmax(0,1fr)}
+  main>*{min-width:0}
+  aside{position:static}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .funnel{grid-template-columns:repeat(2,1fr)}
+  .step:nth-child(2){border-right:0}
+  .step:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+}
+@media (max-width:480px){
+  .wrap{padding:20px 14px 32px}
+  .kpi strong{font-size:1.4rem}
+  .cases button{padding:7px 11px}
+}
+/* Precision entry, scenario sharing and year inspection. */
+.action-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.action-row button,.year-select button{font:inherit;font-weight:650;font-size:.84rem;border:1px solid var(--rule);border-radius:8px;background:var(--deep);color:var(--paper);padding:10px 12px;cursor:pointer;min-height:44px}
+.action-row button:hover,.year-select button:hover{border-color:var(--lime)}
+.action-row button:focus-visible,.year-select button:focus-visible,.precise input:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.action-row button.primary{background:var(--lime);color:var(--navy);border-color:var(--lime)}
+.precise{display:flex;align-items:center;gap:8px}
+.precise input{font:inherit;font-size:.88rem;color:var(--paper);background:var(--navy);border:1px solid var(--rule);border-radius:6px;padding:4px 6px;width:78px;text-align:right}
+.precise span{font-size:.76rem;color:var(--mist)}
+.precise output{margin-left:auto}
+.year-select{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.year-select button[aria-pressed=true]{background:var(--lime);color:var(--navy);border-color:var(--lime)}
+.year-detail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px;background:var(--deep);border-radius:12px}
+.year-detail div{min-width:0}
+.year-detail span{display:block;color:var(--mist);font-size:.78rem}
+.year-detail strong{font-size:clamp(1rem,3vw,1.3rem);display:block;overflow-wrap:anywhere}
+.year-detail .negative{color:var(--warn)}
+.share-status{min-height:1.2em;margin:8px 0 0;color:var(--mist);font-size:.8rem}
+.chart{cursor:crosshair}
+@media(max-width:480px){.year-detail{grid-template-columns:repeat(2,minmax(0,1fr))}.action-row button{flex:1}.year-select{gap:4px}.year-select button{flex:1;padding:8px 6px}.kpi{padding:10px}.kpi strong{overflow-wrap:anywhere}.brand{align-items:flex-start}}
+/* Investor dashboard: compact assumption inputs and decision-oriented results. */
+:root{--accent:#C8F23C;--muted:#9db1c5;--cyan:#76c5e1}
+body{background-image:none;background:linear-gradient(150deg,#0b1f33 0%,#091827 65%);min-height:100vh}
+.wrap{max-width:1450px;padding-top:24px}
+header{border-bottom:0;padding-bottom:0;gap:12px}
+.brand h1{font-size:clamp(1.45rem,2.7vw,2.05rem);letter-spacing:-.04em}
+.brand p{max-width:56ch}
+.custom-note{min-height:1em}
+main{grid-template-columns:310px minmax(0,1fr);gap:22px;margin-top:18px}
+aside{padding:10px 15px 16px;max-height:calc(100vh - 32px);overflow-y:auto;scrollbar-width:thin}
+aside h2{font-size:1.04rem;margin:6px 0 0}
+aside .subtle{font-size:.77rem;margin:2px 0 8px}
+.ctl{padding-bottom:12px}
+.ctl label{color:var(--paper);font-size:.83rem;font-weight:600;line-height:1.35}
+.ctl small{color:var(--muted)}
+.ctl .precise label{font-size:.73rem;color:var(--mist);font-weight:400;margin:0}
+.ctl .precise{justify-content:flex-end;gap:6px}
+.ctl .precise input{width:70px;min-height:30px}
+.ctl-reset{font:inherit;font-size:.73rem;color:var(--muted);background:none;border:0;text-decoration:underline;cursor:pointer;padding:5px}
+.ctl-reset:disabled{visibility:hidden}
+summary{font-size:.88rem;padding:12px 0}
+input[type=range]{height:24px}
+.subtle{color:var(--mist)}
+.results-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.results-head h2{font-size:1.12rem;margin:0}
+.results-head p{font-size:.8rem;margin:2px 0;color:var(--mist)}
+.results-tag{background:var(--deep);color:var(--mist);padding:6px 10px;border-radius:6px;font-size:.78rem}
+.kpis{gap:10px;border:0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.kpi{border:1px solid var(--rule-soft);border-radius:12px;background:var(--deep);padding:15px;min-width:0}
+.kpi strong{font-size:clamp(1.35rem,2.4vw,2rem);letter-spacing:-.04em;overflow-wrap:anywhere}
+.kpi em{display:block;color:var(--mist);line-height:1.4;margin-top:3px}
+.delta{font-size:.75rem;line-height:1.3;margin-top:8px;color:var(--muted)}
+.delta.good{color:var(--lime)}.delta.bad{color:var(--warn)}
+.panel{padding:18px;border:1px solid var(--rule-soft);background:rgba(7,23,42,.65);border-radius:14px;margin-top:16px}
+.panel h2{letter-spacing:-.015em}
+.panel .lead{font-size:.85rem}
+.chart-tabs{display:flex;gap:5px;flex-wrap:wrap;margin:12px 0}
+.chart-tabs button,.compare-pick,.mobile-action{font:inherit;font-size:.83rem;font-weight:650;cursor:pointer;background:var(--navy);color:var(--paper);border:1px solid var(--rule);border-radius:7px;min-height:40px;padding:8px 12px}
+.chart-tabs button[aria-pressed=true],.compare-pick[aria-pressed=true]{color:var(--navy);background:var(--lime);border-color:var(--lime)}
+.chart-tabs button:focus-visible,.compare-pick:focus-visible,.ctl-reset:focus-visible,.mobile-action:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.funding-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.funding-summary div{padding:12px;background:var(--navy);border-radius:8px;min-width:0}
+.funding-summary span{font-size:.77rem;color:var(--mist);display:block}
+.funding-summary strong{display:block;font-size:1.25rem;overflow-wrap:anywhere}
+.funding-summary .bad{color:var(--warn)}
+.chart-readout{font-size:.85rem;color:var(--paper);background:var(--navy);border-radius:8px;padding:8px 12px;margin:6px 0 0}
+.chart-readout strong{color:var(--lime)}
+.compare-table{min-width:585px}
+.compare-table th:first-child,.compare-table td:first-child{position:sticky;left:0;background:#0a1a2c;z-index:1}
+.compare-table tr.current{background:var(--lime-dim)}
+.compare-table .compare-pick{font-size:.78rem;min-height:32px;padding:5px 10px}
+.compare-table .neg{color:var(--warn)}
+.compare-table th,.compare-table td{padding:10px 8px}
+.sens-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.sens-controls label{font-size:.82rem;color:var(--mist)}
+.sens-controls select{font:inherit;font-size:.85rem;background:var(--navy);color:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:8px}
+.sens-list{display:grid;gap:8px}
+.sens-row{display:grid;grid-template-columns:minmax(125px,1.05fr) minmax(90px,1.25fr) minmax(84px,.72fr);gap:10px;align-items:center;font-size:.8rem}
+.sens-row>span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.sens-track{position:relative;height:16px;background:var(--navy);border-radius:3px}
+.sens-track::after{content:"";position:absolute;left:50%;top:0;bottom:0;background:var(--mist);width:1px}
+.sens-bar{position:absolute;height:10px;top:3px;border-radius:2px}
+.sens-bar.good{background:var(--lime)}.sens-bar.bad{background:var(--warn)}
+.sens-range{display:block;font-size:.68rem;color:var(--mist);margin-top:2px}
+.mobile-action{display:none}
+.case-caption{font-size:.8rem;color:var(--mist);margin:0 0 10px}
+.notes{border:0;margin-top:18px;padding:0 4px;color:var(--mist)}
+.funnel,.dcshare{border-color:var(--rule-soft)}
+.year-detail{background:var(--navy)}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none;overflow:visible}.mobile-action{display:block;width:100%;margin:8px 0 2px;background:var(--lime);color:var(--navy);border-color:var(--lime)}aside.mobile-collapsed{display:none}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:580px){.wrap{padding:16px 12px 32px}header{align-items:flex-start}.cases{width:100%}.cases button{flex:1;min-height:38px}.custom-note{text-align:left}.brand img{width:40px;height:40px}.brand p{font-size:.82rem}.kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.kpi{padding:11px}.kpi span{font-size:.74rem}.kpi strong{font-size:1.45rem}.kpi em,.delta{font-size:.7rem}.panel{padding:12px}.funding-summary{grid-template-columns:1fr;gap:6px}.funding-summary div{display:flex;align-items:center;justify-content:space-between;gap:10px}.funding-summary strong{font-size:1.1rem}.sens-row{grid-template-columns:minmax(92px,1fr) minmax(64px,.8fr) minmax(70px,.7fr);font-size:.72rem;gap:7px}.sens-row>span{overflow-wrap:anywhere}.chart-tabs button{flex:1;padding:7px}.results-head{margin-bottom:8px}.panel .lead{font-size:.81rem}}
+@media print{body{background:white!important;color:#111;--navy:#fff;--deep:#fff;--rule:#aaa;--rule-soft:#ddd;--paper:#111;--mist:#333;--lime:#246b30;--warn:#a22;--muted:#555}.wrap{max-width:none;padding:0}header .cases,.mobile-action,aside,.chart-tabs,.action-row,.compare-pick,.sens-controls{display:none!important}main{display:block}.panel,.kpi{background:white;break-inside:avoid}.chart{max-height:250px}.notes{color:#333}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">
+    <img src="/gridpass-site/brand-assets/logo/gridpass-mark-dark.svg" alt="GridPass logo">
+    <div>
+      <h1>GridPass business case</h1>
+      <p>Interactive investor model · 2027–2031 · illustrative, not a forecast.</p>
+    </div>
+  </div>
+  <div>
+    <div class="cases" role="group" aria-label="Case">
+      <button type="button" data-case="Worst" aria-pressed="false">Worst</button>
+      <button type="button" data-case="Downside" aria-pressed="false">Downside</button>
+      <button type="button" data-case="Base" aria-pressed="true">Base</button>
+    </div>
+    <div class="custom-note" id="caseNote" aria-live="polite"></div>
+  </div>
+</header>
+
+<button type="button" class="mobile-action" id="toggleAssumptions" aria-expanded="false" aria-controls="assumptions">Edit 14 assumptions</button>
+<main>
+<aside aria-label="Assumptions" id="assumptions" class="mobile-collapsed">
+  <h2>Assumptions</h2><p class="subtle">Move a slider or enter a value. Results update instantly.</p>
+  <details open>
+    <summary>Savings and prices</summary>
+    <div id="g1"></div>
+  </details>
+  <details open>
+    <summary>Pace and customer mix</summary>
+    <div id="g2"></div>
+  </details>
+  <details>
+    <summary>Pricing and addressable share</summary>
+    <div id="g3"></div>
+  </details>
+  <details>
+    <summary>Delivery, approvals and cash</summary>
+    <div id="g4"></div>
+  </details>
+  <button type="button" class="reset" id="reset">Reset to base case</button>
+  <div class="action-row"><button type="button" class="primary" id="shareScenario">Copy scenario link</button><button type="button" id="exportCsv">Export CSV</button></div>
+  <p class="share-status" id="shareStatus" role="status"></p>
+  <button type="button" class="mobile-action" id="showResults">View results</button>
+</aside>
+
+<section aria-label="Results" id="results">
+  <div class="results-head"><div><h2 id="scenarioHeading">Base case</h2><p>All values are model estimates, not actual results.</p></div><span class="results-tag">EUR · annual model</span></div>
+  <div class="kpis" aria-live="polite">
+    <div class="kpi" id="k-rev"><span>Revenue 2031</span><strong>–</strong><em></em></div>
+    <div class="kpi" id="k-ebitda"><span>EBITDA 2031</span><strong>–</strong><em></em></div>
+    <div class="kpi" id="k-peak"><span>Peak funding need</span><strong>–</strong><em>incl. wait for gain-share payments</em></div>
+    <div class="kpi" id="k-pos"><span>First year in profit (EBITDA)</span><strong>–</strong><em></em></div>
+    <div class="kpi" id="k-sites"><span>Sites under management, end 2031</span><strong>–</strong><em></em></div>
+    <div class="kpi" id="k-sav"><span>Modeled customer savings, 2031</span><strong>–</strong><em>before GridPass fees</em></div>
+  </div>
+
+  <div class="panel">
+    <h2 id="chartHeading">Revenue and EBITDA</h2>
+    <p class="lead" id="chartLead">Revenue by segment with EBITDA. Select a year to inspect the numbers.</p>
+    <div class="chart-tabs" role="group" aria-label="Chart view">
+      <button type="button" data-chart="revenue" aria-pressed="true">Revenue</button>
+      <button type="button" data-chart="cash" aria-pressed="false">Cash & funding</button>
+      <button type="button" data-chart="sites" aria-pressed="false">Site growth</button>
+    </div>
+    <svg class="chart" id="chart" viewBox="0 0 760 340" role="img" aria-label="Revenue by segment and EBITDA, 2027 to 2031"></svg>
+    <div class="legend" id="chartLegend">
+      <span><i style="background:var(--paper)"></i>Factories</span>
+      <span><i style="background:var(--mist);border-color:var(--mist)"></i>Captive AI data centres</span>
+      <span><i style="background:repeating-linear-gradient(45deg,transparent 0 3px,var(--mist) 3px 4px)"></i>Colocation data centres</span>
+      <span><i style="background:var(--lime);border-color:var(--lime);height:3px;vertical-align:3px"></i>EBITDA, profit</span>
+      <span><i style="background:#FF5A4E;border-color:#FF5A4E;height:3px;vertical-align:3px"></i>EBITDA, loss</span>
+    </div>
+    <p class="chart-readout" id="chartReadout" aria-live="polite"></p>
+  </div>
+
+  <div class="panel">
+    <h2>Funding position</h2>
+    <p class="lead">The model includes €2.75m of planned funding. These figures use annual cash balances, not monthly liquidity.</p>
+    <div class="funding-summary" id="fundingSummary"></div>
+  </div>
+
+  <div class="panel">
+    <h2>Compare business cases</h2>
+    <p class="lead">All presets use the original assumptions. Select a preset to load it; your custom case appears separately.</p>
+    <div class="tbl-wrap"><table class="compare-table" id="compareTable" aria-label="Business case comparison"></table></div>
+  </div>
+
+  <div class="panel">
+    <h2>Sensitivity analysis</h2>
+    <p class="lead">Change one assumption at a time by 10% of its allowed slider range in either direction, leaving the others unchanged. Ranked by the largest absolute effect on the selected metric.</p>
+    <div class="sens-controls"><label for="sensMetric">Metric</label><select id="sensMetric"><option value="ebitda">2031 EBITDA</option><option value="revenue">2031 revenue</option><option value="funding">Peak funding need</option></select></div>
+    <div class="sens-list" id="sensList"></div>
+    <p class="case-caption">Bars show lower and higher outcomes relative to the current case. This is a local sensitivity test, not a probability distribution.</p>
+  </div>
+
+  <div class="panel">
+    <h2>Inspect a year</h2>
+    <p class="lead">Select a year or tap the chart to see its financial and operational results.</p>
+    <div class="year-select" id="yearSelect" role="group" aria-label="Select year"></div>
+    <div class="year-detail" id="yearDetail" aria-live="polite"></div>
+  </div>
+
+  <div class="panel">
+    <h2>Year by year</h2>
+    <p class="lead">EUR, rounded. Cash includes the planned rounds: EUR 250k pre-seed and EUR 1.5m seed in 2027, EUR 1.0m extension in 2028.</p>
+    <div class="tbl-wrap"><table id="tbl"></table></div>
+  </div>
+
+  <div class="panel">
+    <h2>Market size</h2>
+    <p class="lead">From the yearly electricity bill of EU data centres and EU industry down to what this plan earns in 2031.</p>
+    <div class="funnel" id="funnel"></div>
+    <div class="dcshare" id="dcshare"></div>
+  </div>
+
+  <div class="notes">
+    <p>Illustrative model for discussion, not a forecast or an offer. The savings range, funding plan and other inputs are assumptions from the supplied model. They do not establish achieved savings or secured funding. The proposed measurement method uses a 12-month baseline and independent verification; pricing includes a share of verified savings plus a platform fee.</p>
+    <p>Market data: EU data centres 114 TWh expected by 2030, and about 2,140 data centres above 500 kW (770 reported in 2024, about 36% of the estimated total), both European Commission, COM(2026) 500; EU industry 818 TWh of electricity in 2024 (Eurostat). Market references are as stated in the supplied model and are not independently validated here. Core cost plans are not restructured in Downside and Worst; variable costs still respond to model inputs.</p>
+  </div>
+</section>
+</main>
+</div>
+
+<script>
+function gridpassModel(p) {
+  const Y = [2027, 2028, 2029, 2030, 2031];
+  const segs = ['mfg', 'cap', 'colo'];
+  const S = {
+    mfg:  { mw: 5,  h: 4500, price: 150, addr: p.addrMfg,  gs: p.gsMfg, fee: 24,  onb: 30, churn: 0.05, eng: 8, travel: 3, cs: 25, mv: 8,  cloud: 3 },
+    cap:  { mw: 20, h: 7000, price: 130, addr: p.addrCap,  gs: p.gsDc,  fee: 120, onb: 80, churn: 0.03, eng: 3, travel: 8, cs: 8,  mv: 20, cloud: 12 },
+    colo: { mw: 20, h: 7000, price: 130, addr: p.addrColo, gs: p.gsDc,  fee: 80,  onb: 60, churn: 0.03, eng: 4, travel: 6, cs: 10, mv: 15, cloud: 8 }
+  };
+  const newMfg = [2, 10, 30, 70, 130], newDc = [2, 4, 8, 14, 24], capShare = [0.5, 0.5, 0.45, 0.45, 0.4];
+  const coreFte = [8, 14, 22, 32, 44], certBase = [300, 150, 150, 150, 150], dsoNew = [2, 4, 6, 8, 10];
+  const platFixed = [60, 120, 220, 350, 500], sm = [150, 450, 1000, 1800, 2800];
+  const util = 0.75, firstYear = 0.5, preSeedFte = 4, seedMonth = 6;
+  const out = { years: Y, rev: { mfg: [], cap: [], colo: [] }, revTotal: [], ebitda: [], cf: [], cumCf: [], cash: [], gain: [], closing: { mfg: [], cap: [], colo: [] }, fte: [], newSites: [], savings: [] };
+  const open = { mfg: 0, cap: 0, colo: 0 };
+  let cumCf = 0, prevAR = 0, cash = 0, dsoCum = 0;
+  const rounds = [250 + 1500, 1000, 0, 0, 0];
+  for (let t = 0; t < 5; t++) {
+    const pi = Math.pow(1.02, t), wi = Math.pow(1.04, t), loaded = 85 * wi;
+    const share = Math.max(0, Math.min(1, capShare[t] + p.capShift));
+    const nw = { mfg: newMfg[t] * p.ramp, cap: newDc[t] * share * p.ramp, colo: newDc[t] * (1 - share) * p.ramp };
+    let rev = 0, direct = 0, gainT = 0, depFte = 0, csFte = 0, newT = 0, savT = 0;
+    for (const s of segs) {
+      const c = S[s];
+      const sav = s === 'mfg' ? p.savMfg : p.savDc;
+      const bill = c.mw * c.h / 1000 * c.price * p.priceMult;  // EUR k
+      const savingsSite = bill * c.addr * sav;
+      const churn = open[s] * c.churn * p.churnMult;
+      const closing = open[s] + nw[s] - churn;
+      const w = open[s] - churn + nw[s] * firstYear;
+      const gain = w * savingsSite * c.gs * pi;
+      const r = gain + w * c.fee * pi + nw[s] * c.onb * pi;
+      const dF = nw[s] / (c.eng * util * p.prodMult);
+      const dep = dF * loaded + nw[s] * c.travel * pi;
+      const cF = w / (c.cs * util);
+      const d = dep + cF * loaded + w * (c.mv + c.cloud) * pi;
+      out.rev[s].push(r); out.closing[s].push(closing);
+      rev += r; direct += d; gainT += gain; depFte += dF; csFte += cF; newT += nw[s]; savT += w * savingsSite * pi;
+      open[s] = closing;
+    }
+    const core = t === 0 ? (preSeedFte * (seedMonth - 1) + coreFte[0] * (13 - seedMonth)) / 12 : coreFte[t];
+    const personnel = core * loaded;
+    const dsoCost = dsoNew[t] * 60 * p.dsoMult + dsoCum * 12 * p.dsoMult;
+    dsoCum += dsoNew[t];
+    const opex = personnel + certBase[t] + dsoCost + platFixed[t] + sm[t] + personnel * 0.12;
+    const ebitda = rev - direct - opex;
+    const ar = gainT * p.lag / 12;
+    const cf = ebitda - (ar - prevAR); prevAR = ar;
+    cumCf += cf; cash += rounds[t] + cf;
+    out.revTotal.push(rev); out.ebitda.push(ebitda); out.cf.push(cf); out.cumCf.push(cumCf); out.cash.push(cash);
+    out.gain.push(gainT); out.fte.push(core + depFte + csFte); out.newSites.push(newT); out.savings.push(savT);
+  }
+  out.peakFunding = -Math.min(0, ...out.cumCf);
+  const pos = out.ebitda.findIndex(v => v > 0);
+  out.firstPositive = pos < 0 ? 'After 2031' : String(Y[pos]);
+  out.sites2031 = out.closing.mfg[4] + out.closing.cap[4] + out.closing.colo[4];
+  out.dcSites2031 = out.closing.cap[4] + out.closing.colo[4];
+  return out;
+}
+const CASES = {
+  Base:     { savMfg: 0.25,  savDc: 0.25,  ramp: 1.0, priceMult: 1.0, capShift: 0,    lag: 6,  dsoMult: 1.0, prodMult: 1.0, churnMult: 1.0 },
+  Downside: { savMfg: 0.225, savDc: 0.225, ramp: 0.7, priceMult: 0.9, capShift: -0.1, lag: 9,  dsoMult: 1.5, prodMult: 0.8, churnMult: 1.5 },
+  Worst:    { savMfg: 0.2,   savDc: 0.2,   ramp: 0.4, priceMult: 0.8, capShift: -0.2, lag: 12, dsoMult: 2.0, prodMult: 0.6, churnMult: 2.0 }
+};
+const FIXED = { addrMfg: 0.4, addrCap: 0.25, addrColo: 0.10, gsMfg: 0.30, gsDc: 0.25 };
+
+
+
+const CONTROLS = [
+  {g:'g1', id:'savMfg', label:'Audited savings, factories', min:.1, max:.4, step:.005, fmt:'pct1', note:'Share of the addressable part of the bill saved each year'},
+  {g:'g1', id:'savDc', label:'Audited savings, data centres', min:.1, max:.4, step:.005, fmt:'pct1'},
+  {g:'g1', id:'priceMult', label:'Electricity price vs plan', min:.5, max:1.5, step:.05, fmt:'pct0', note:'Lower prices shrink every bill and every saving'},
+  {g:'g2', id:'ramp', label:'Pace of new sites vs plan', min:.2, max:1.5, step:.05, fmt:'pct0', note:'Plan: 154 new sites in 2031 (130 factories, 24 data centres)'},
+  {g:'g2', id:'capShift', label:'Captive AI share of new data centres', min:-.3, max:.3, step:.05, fmt:'pp', note:'Shift vs plan (40–50%). Captive AI operators control their workloads; colocation operators do not'},
+  {g:'g2', id:'churnMult', label:'Customer churn vs plan', min:.5, max:3, step:.1, fmt:'pct0', note:'Plan: 5% of factories and 3% of data centres leave each year'},
+  {g:'g3', id:'gsMfg', label:'GridPass share of savings, factories', min:.15, max:.45, step:.01, fmt:'pct0'},
+  {g:'g3', id:'gsDc', label:'GridPass share of savings, data centres', min:.15, max:.45, step:.01, fmt:'pct0'},
+  {g:'g3', id:'addrMfg', label:'Addressable share of bill, factories', min:.15, max:.6, step:.01, fmt:'pct0', note:'Capacity charges, penalties and energy for loads that can be shifted'},
+  {g:'g3', id:'addrCap', label:'Addressable share, captive AI', min:.05, max:.45, step:.01, fmt:'pct0'},
+  {g:'g3', id:'addrColo', label:'Addressable share, colocation', min:0, max:.3, step:.01, fmt:'pct0'},
+  {g:'g4', id:'prodMult', label:'Deployment speed vs plan', min:.4, max:1.6, step:.05, fmt:'pct0', note:'Plan: an engineer commissions 8 factories or 3–4 data centres a year'},
+  {g:'g4', id:'dsoMult', label:'Grid-operator approvals vs plan', min:.5, max:3, step:.1, fmt:'pct0', note:'Each grid operator approves the limiter separately'},
+  {g:'g4', id:'lag', label:'Wait for gain-share payment', min:0, max:12, step:1, fmt:'mo', note:'Gain share is paid after the yearly savings audit'}
+];
+const BASE = Object.assign({}, FIXED, CASES.Base);
+let state = Object.assign({}, BASE);
+let activeCase = 'Base';
+let selectedYear = 4;
+let currentResults;
+function controlScale(c){return c.fmt==='mo'?1:100;}
+function controlUnit(c){return c.fmt==='mo'?'mo':c.fmt==='pp'?'pp':'%';}
+function clampControl(c,v){return Math.max(c.min,Math.min(c.max,Number((c.min+Math.round((v-c.min)/c.step)*c.step).toFixed(6))));}
+function scenarioURL(){
+  const url=new URL(location.href);
+  url.hash=activeCase==='Base'?'':new URLSearchParams(activeCase?{case:activeCase}:Object.fromEntries([['case','Custom'],...CONTROLS.map(c=>[c.id,String(state[c.id])])])).toString();
+  return url.href;
+}
+function restoreScenario(){
+  const q=new URLSearchParams(location.hash.slice(1));
+  const name=q.get('case');
+  if(name&&Object.prototype.hasOwnProperty.call(CASES,name)){
+    activeCase=name; state=Object.assign({},FIXED,CASES[name]); return;
+  }
+  if(name==='Custom'){
+    state=Object.assign({},BASE); activeCase=null;
+    CONTROLS.forEach(c=>{const raw=q.get(c.id);if(raw!==null&&raw.trim()!==''&&Number.isFinite(Number(raw)))state[c.id]=clampControl(c,Number(raw));});
+  }
+}
+function drawYear(o){
+  currentResults=o;
+  document.querySelectorAll('#yearSelect button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===selectedYear)));
+  const i=selectedYear;
+  const sites=o.closing.mfg[i]+o.closing.cap[i]+o.closing.colo[i];
+  const metrics=[['Revenue',o.revTotal[i],eur],['EBITDA',o.ebitda[i],eur],['Cash flow before funding',o.cf[i],eur],['Year-end cash',o.cash[i],eur],['Sites under management',sites,Math.round],['Customer savings',o.savings[i],eur],['New sites',o.newSites[i],Math.round],['Team (FTE)',o.fte[i],Math.round],['Gain-share revenue',o.gain[i],eur]];
+  drawReadout(o);
+  document.getElementById('yearDetail').innerHTML=metrics.map(([label,val,format])=>'<div><span>'+label+'</span><strong'+(val<0?' class="negative"':'')+'>'+format(val)+'</strong></div>').join('');
+}
+function exportCsv(){
+  const o=gridpassModel(state);
+  const rows=[['Year','Revenue EUR','Factories EUR','Captive AI EUR','Colocation EUR','EBITDA EUR','Cash flow before funding EUR','Year-end cash EUR','Sites','FTE','Customer savings EUR','Gain-share revenue EUR']];
+  o.years.forEach((y,i)=>rows.push([y,...[o.revTotal[i],o.rev.mfg[i],o.rev.cap[i],o.rev.colo[i],o.ebitda[i],o.cf[i],o.cash[i]].map(v=>Math.round(v*1000)),Math.round(o.closing.mfg[i]+o.closing.cap[i]+o.closing.colo[i]),Math.round(o.fte[i]),Math.round(o.savings[i]*1000),Math.round(o.gain[i]*1000)]));
+  rows.push([],['Assumption','Value'],...CONTROLS.map(c=>[c.label,fmtVal(state[c.id],c.fmt)]));
+  const csv=rows.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');
+  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  const a=document.createElement('a');a.href=url;a.download='gridpass-business-case.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+async function shareScenario(){
+  const url=scenarioURL(), status=document.getElementById('shareStatus');
+  try{await navigator.clipboard.writeText(url);status.textContent='Scenario link copied.';}
+  catch(e){const input=document.createElement('textarea');input.value=url;document.body.appendChild(input);input.select();let ok=false;try{ok=document.execCommand('copy');}catch(_){}input.remove();status.textContent=ok?'Scenario link copied.':'Copy the scenario URL from the address bar.';}
+}
+
+function fmtVal(v, f){
+  if(f==='pct1') return (v*100).toFixed(1)+'%';
+  if(f==='pct0') return Math.round(v*100)+'%';
+  if(f==='pp') return (v>0?'+':v<0?'\u2212':'')+Math.round(Math.abs(v)*100)+' pp';
+  if(f==='mo') return v+(v===1?' month':' months');
+  return v;
+}
+function eur(k){
+  const neg=k<0, a=Math.abs(k);
+  const s = a<0.5 ? '0' : a>=1000 ? '\u20ac'+(a/1000).toFixed(a>=10000?1:2)+'m' : '\u20ac'+Math.round(a)+'k';
+  return (neg?'\u2212':'')+s;
+}
+function eurM(m){ // input in EUR m
+  if(m>=1000) return '\u20ac'+(m/1000).toFixed(1)+'bn';
+  if(m>=100) return '\u20ac'+Math.round(m)+'m';
+  return '\u20ac'+m.toFixed(1)+'m';
+}
+
+function buildControls(){
+  CONTROLS.forEach(c=>{
+    const box=document.createElement('div'); box.className='ctl';
+    box.innerHTML = '<label for="'+c.id+'"><span>'+c.label+'</span><output id="o-'+c.id+'"></output></label>'+
+      '<input type="range" id="'+c.id+'" min="'+c.min+'" max="'+c.max+'" step="'+c.step+'">'+
+      '<div class="precise"><label for="n-'+c.id+'">Exact value</label><input id="n-'+c.id+'" type="number" inputmode="decimal" aria-label="'+c.label+' ('+controlUnit(c)+')" min="'+(c.min*controlScale(c))+'" max="'+(c.max*controlScale(c))+'" step="'+Number((c.step*controlScale(c)).toFixed(6))+'"><span>'+controlUnit(c)+'</span></div>'+(c.note?'<small>'+c.note+'</small>':'');
+    document.getElementById(c.g).appendChild(box);
+    const el=box.querySelector('input');
+    el.addEventListener('input',()=>{ state[c.id]=parseFloat(el.value); activeCase=null; render(); });
+    const exact=box.querySelector('input[type=number]');
+    const reset=document.createElement('button');reset.type='button';reset.className='ctl-reset';reset.textContent='Reset';reset.id='r-'+c.id;reset.setAttribute('aria-label','Reset '+c.label+' to base');
+    box.querySelector('.precise').appendChild(reset);
+    reset.addEventListener('click',()=>{state[c.id]=BASE[c.id];activeCase=null;render();});
+    exact.addEventListener('change',()=>{if(exact.value.trim()!==''&&Number.isFinite(Number(exact.value))){state[c.id]=clampControl(c,Number(exact.value)/controlScale(c));activeCase=null;}render();});
+    exact.addEventListener('keydown',e=>{if(e.key==='Enter'){exact.blur();}});
+  });
+}
+function syncControls(){
+  CONTROLS.forEach(c=>{
+    const el=document.getElementById(c.id); el.value=state[c.id];
+    document.getElementById('n-'+c.id).value=Number((state[c.id]*controlScale(c)).toFixed(6));
+    document.getElementById('o-'+c.id).textContent=fmtVal(state[c.id],c.fmt);
+    document.getElementById('r-'+c.id).disabled=Math.abs(state[c.id]-BASE[c.id])<1e-8;
+  });
+  document.querySelectorAll('.cases button').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.case===activeCase)));
+  document.getElementById('caseNote').textContent = activeCase ? 'Preset assumptions' : 'Custom assumptions';
+  document.getElementById('scenarioHeading').textContent=(activeCase||'Custom')+' case';
+}
+function setKpi(id, value, sub, neg){
+  const el=document.getElementById(id);
+  el.querySelector('strong').textContent=value;
+  if(sub!==undefined) el.querySelector('em').textContent=sub;
+  el.classList.toggle('neg', !!neg);
+}
+
+function drawChart(o){
+  const svg=document.getElementById('chart');
+  const W=760,H=340,L=64,R=16,T=18,B=40;
+  const tops=o.revTotal, lows=o.ebitda;
+  let max=Math.max(...tops, ...lows, 1), min=Math.min(0, ...lows);
+  const span=max-min; max+=span*.06; if(min<0) min-=span*.06;
+  const y=v=>T+(max-v)/(max-min)*(H-T-B);
+  const n=5, slot=(W-L-R)/n, bw=Math.min(64, slot*.46);
+  const x=i=>L+slot*i+slot/2;
+  let s='<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#0B1F33"/><line x1="0" y1="0" x2="0" y2="6" stroke="#A9BCCF" stroke-width="2"/></pattern></defs>';
+  // grid
+  const step=niceStep((max-min)/8);
+  for(let v=Math.floor(min/step)*step; v<=max; v+=step){
+    if(v<min) continue;
+    const yy=y(v);
+    s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+yy+'" y2="'+yy+'" stroke="#183048" stroke-width="1"/>';
+    s+='<text x="'+(L-8)+'" y="'+(yy+4)+'" text-anchor="end" fill="#7E93A8" font-size="11">'+axisEur(v)+'</text>';
+  }
+  s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="#A9BCCF" stroke-width="1" stroke-dasharray="4 4"/>';
+  for(let i=0;i<n;i++){
+    let base=0; const cx=x(i);
+    [['mfg','#F2F5F7','#F2F5F7'],['cap','#A9BCCF','#A9BCCF'],['colo','url(#hatch)','#A9BCCF']].forEach(([k,fill,stroke])=>{
+      const v=o.rev[k][i]; if(v<=0) return;
+      const y1=y(base+v), y0=y(base);
+      s+='<rect x="'+(cx-bw/2)+'" y="'+y1+'" width="'+bw+'" height="'+Math.max(0,y0-y1)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1"><title>'+o.years[i]+' '+({mfg:'factories',cap:'captive AI',colo:'colocation'})[k]+': '+eur(v)+'</title></rect>';
+      base+=v;
+    });
+    s+='<text x="'+cx+'" y="'+(y(tops[i])-8)+'" text-anchor="middle" fill="#F2F5F7" font-size="12" font-weight="700">'+eur(tops[i])+'</text>';
+    s+='<text x="'+cx+'" y="'+(H-14)+'" text-anchor="middle" fill="#A9BCCF" font-size="12">'+o.years[i]+'</text>';
+  }
+  const POS='#C8F23C', NEG='#FF5A4E';
+  const seg=(x1,v1,x2,v2)=>{ s+='<line x1="'+x1+'" y1="'+y(v1)+'" x2="'+x2+'" y2="'+y(v2)+'" stroke="'+((v1+v2)/2<0?NEG:POS)+'" stroke-width="3" stroke-linecap="round"/>'; };
+  for(let i=0;i<n-1;i++){
+    const a=lows[i], b=lows[i+1], x1=x(i), x2=x(i+1);
+    if((a<0&&b>0)||(a>0&&b<0)){ const xm=x1+(x2-x1)*(a/(a-b)); seg(x1,a,xm,0); seg(xm,0,x2,b); }
+    else seg(x1,a,x2,b);
+  }
+  lows.forEach((v,i)=>{
+    s+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="5" fill="#0B1F33" stroke="'+(v<0?NEG:POS)+'" stroke-width="2.5"><title>'+o.years[i]+' EBITDA: '+eur(v)+'</title></circle>';
+  });
+  svg.innerHTML=s;
+}
+function axisEur(v){
+  if(Math.abs(v)<0.5) return '0';
+  const s=v<0?'\u2212':'', a=Math.abs(v);
+  return s+'\u20ac'+(a>=1000?(+(a/1000).toFixed(1))+'m':Math.round(a)+'k');
+}
+function niceStep(raw){
+  const p=Math.pow(10,Math.floor(Math.log10(Math.max(raw,1)))); const f=raw/p;
+  return (f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p;
+}
+
+function drawTable(o){
+  const rows=[
+    ['Revenue', o.revTotal, true],
+    ['Factories', o.rev.mfg],
+    ['Captive AI data centres', o.rev.cap],
+    ['Colocation data centres', o.rev.colo],
+    ['EBITDA', o.ebitda, true],
+    ['Cash flow before funding', o.cf],
+    ['Cash at year end', o.cash, true]
+  ];
+  let h='<thead><tr><th scope="col">EUR</th>'+o.years.map(y=>'<th scope="col">'+y+'</th>').join('')+'</tr></thead><tbody>';
+  rows.forEach(([lab,arr,strong])=>{
+    h+='<tr'+(strong?' class="strong"':'')+'><td>'+lab+'</td>'+arr.map(v=>'<td'+(v<-0.5?' class="neg"':'')+'>'+eur(v)+'</td>').join('')+'</tr>';
+  });
+  const sites=o.years.map((_,i)=>o.closing.mfg[i]+o.closing.cap[i]+o.closing.colo[i]);
+  h+='<tr><td>Sites under management</td>'+sites.map(v=>'<td>'+Math.round(v)+'</td>').join('')+'</tr>';
+  h+='<tr><td>Team (FTE)</td>'+o.fte.map(v=>'<td>'+Math.round(v)+'</td>').join('')+'</tr>';
+  document.getElementById('tbl').innerHTML=h+'</tbody>';
+}
+
+function drawFunnel(o){
+  const p=state;
+  const dcTam=114*130*p.priceMult, mTam=818*150*p.priceMult;            // EUR m
+  const dcSam=dcTam*(0.3*p.addrCap+0.7*p.addrColo), mSam=mTam*0.3*p.addrMfg;
+  const pool=dcSam*p.savDc*p.gsDc + mSam*p.savMfg*p.gsMfg;
+  const plan=o.gain[4]/1000;
+  const tam=dcTam+mTam, sam=dcSam+mSam;
+  const dcTwh=(o.closing.cap[4]+o.closing.colo[4])*0.14, share=dcTwh/114;
+  const steps=[
+    ['Total market (TAM)', eurM(tam), 'Yearly electricity bill of EU data centres and EU industry', 1],
+    ['Addressable (SAM)', eurM(sam), 'Part of the bill GridPass can act on in the sites it targets', sam/tam],
+    ['Revenue pool', eurM(pool), 'GridPass share of savings if every target site used it', pool/tam],
+    ['2031 gain-share revenue', eurM(plan), (pool>0?(plan/pool*100).toFixed(1):'0')+'% of the modeled gain-share pool (excludes fees)', plan/tam]
+  ];
+  const EU_DC=2140, dcN=o.closing.cap[4]+o.closing.colo[4];
+  document.getElementById('dcshare').innerHTML=
+    '<div><span>Data centres under management, 2031</span><strong>'+Math.round(dcN)+' of ~'+EU_DC.toLocaleString('en')+'</strong><p>EU data centres above 500 kW (European Commission estimate)</p></div>'+
+    '<div><span>Share of EU data centres by number</span><strong>'+(dcN/EU_DC*100).toFixed(1)+'%</strong><p>Counts every site above 500 kW, small ones included</p></div>'+
+    '<div><span>Share of EU data-centre electricity</span><strong>'+(share*100).toFixed(1)+'%</strong><p>Higher than the count share because the plan assumes large sites (20 MW on average)</p></div>';
+  document.getElementById('funnel').innerHTML=steps.map(([a,b,c,f])=>
+    '<div class="step"><span>'+a+'</span><strong>'+b+'</strong><p>'+c+'</p><div class="bar"><b style="width:'+Math.max(1,Math.min(100,Math.sqrt(f)*100)).toFixed(1)+'%"></b></div></div>').join('');
+}
+
+function render(){
+  syncControls();
+  const o=gridpassModel(state);
+  setKpi('k-rev', eur(o.revTotal[4]), 'cumulative 2027–2031: '+eur(o.revTotal.reduce((a,b)=>a+b,0)));
+  setKpi('k-ebitda', eur(o.ebitda[4]), o.revTotal[4]>0?'margin '+Math.round(o.ebitda[4]/o.revTotal[4]*100)+'%':'', o.ebitda[4]<0);
+  setKpi('k-peak', eur(o.peakFunding), undefined, false);
+  setKpi('k-pos', o.firstPositive, o.firstPositive==='After 2031'?'not within the plan period':'', o.firstPositive==='After 2031');
+  setKpi('k-sites', Math.round(o.sites2031), Math.round(o.closing.mfg[4])+' factories, '+Math.round(o.dcSites2031)+' data centres');
+  setKpi('k-sav', eur(o.savings[4]));
+  currentResults=o;
+  drawActiveChart(o); drawTable(o); drawFunnel(o); drawYear(o);
+  drawFunding(o); drawCompare(o); drawSensitivity(o); drawDeltas(o);
+  history.replaceState(null,"",scenarioURL());
+}
+
+let chartMode='revenue';
+const presetResults=Object.fromEntries(Object.entries(CASES).map(([name,p])=>[name,gridpassModel({...FIXED,...p})]));
+const revenueLegend=document.getElementById('chartLegend').innerHTML;
+function fundingGap(o){return Math.max(0,-Math.min(0,...o.cash));}
+function signedEur(v){return (v>0?'+':'')+eur(v);}
+function drawFunding(o){
+  const minCash=Math.min(...o.cash), low=o.cash.indexOf(minCash), gap=fundingGap(o);
+  document.getElementById('fundingSummary').innerHTML=[
+    ['Minimum year-end cash',eur(minCash),minCash<0,' ('+o.years[low]+')'],
+    ['Additional funding gap',eur(gap),gap>0,''],
+    ['Year-end cash, 2031',eur(o.cash[4]),o.cash[4]<0,'']
+  ].map(([label,v,bad,detail])=>'<div><span>'+label+detail+'</span><strong class="'+(bad?'bad':'')+'">'+v+'</strong></div>').join('');
+}
+function drawDeltas(o){
+  const b=presetResults.Base, items=[['k-rev',o.revTotal[4]-b.revTotal[4],1],['k-ebitda',o.ebitda[4]-b.ebitda[4],1],['k-peak',o.peakFunding-b.peakFunding,-1],['k-sites',o.sites2031-b.sites2031,1],['k-sav',o.savings[4]-b.savings[4],1]];
+  items.forEach(([id,d,direction])=>{const root=document.getElementById(id);let el=root.querySelector('.delta');if(!el){el=document.createElement('div');root.appendChild(el);}el.className='delta '+(Math.abs(d)<.5?'':d*direction>0?'good':'bad');el.textContent=Math.abs(d)<.5?'Same as base':(id==='k-sites'?(d>0?'+':'')+Math.round(d):signedEur(d))+' vs base';});
+  const p=document.getElementById('k-pos');let e=p.querySelector('.delta');if(!e){e=document.createElement('div');p.appendChild(e);}e.className='delta';e.textContent='Base: '+b.firstPositive;
+}
+function drawCompare(o){
+  const names=['Base','Downside','Worst'];
+  const rows=names.map(n=>[n,presetResults[n]]);
+  if(!activeCase)rows.push(['Custom',o]);
+  document.getElementById('compareTable').innerHTML='<thead><tr><th>Case</th><th>2031 revenue</th><th>2031 EBITDA</th><th>Peak funding</th><th>Extra cash gap</th><th>First profit</th></tr></thead><tbody>'+rows.map(([n,x])=>{
+    const current=(activeCase||'Custom')===n;
+    return '<tr class="'+(current?'current':'')+'"><th scope="row">'+(n==='Custom'?'Custom (active)':'<button type="button" class="compare-pick" data-load="'+n+'" aria-pressed="'+current+'">'+n+'</button>')+'</th><td>'+eur(x.revTotal[4])+'</td><td class="'+(x.ebitda[4]<0?'neg':'')+'">'+eur(x.ebitda[4])+'</td><td>'+eur(x.peakFunding)+'</td><td class="'+(fundingGap(x)>0?'neg':'')+'">'+eur(fundingGap(x))+'</td><td>'+x.firstPositive+'</td></tr>';
+  }).join('')+'</tbody>';
+}
+function sensitivityRows(p,metric){
+  const get=o=>metric==='funding'?o.peakFunding:metric==='revenue'?o.revTotal[4]:o.ebitda[4];
+  const base=get(gridpassModel(p));
+  return CONTROLS.map(c=>{
+    const delta=Math.max(c.step,(c.max-c.min)*.1), lo=clampControl(c,p[c.id]-delta), hi=clampControl(c,p[c.id]+delta);
+    const a=get(gridpassModel({...p,[c.id]:lo}))-base,b=get(gridpassModel({...p,[c.id]:hi}))-base;
+    return {c,lo,hi,a,b,magnitude:Math.max(Math.abs(a),Math.abs(b))};
+  }).sort((a,b)=>b.magnitude-a.magnitude);
+}
+function drawSensitivity(o){
+  const metric=document.getElementById('sensMetric').value, rows=sensitivityRows(state,metric), max=Math.max(1,...rows.map(r=>r.magnitude));
+  const bar=v=>{const good=metric==='funding'?v<0:v>0;return '<i class="sens-bar '+(good?'good':'bad')+'" style="left:'+(v<0?50-50*Math.abs(v)/max:50)+'%;width:'+(50*Math.abs(v)/max)+'%"></i>';};
+  document.getElementById('sensList').innerHTML=rows.map(({c,lo,hi,a,b})=>'<div class="sens-row"><span>'+c.label+'<span class="sens-range">'+fmtVal(lo,c.fmt)+' → '+fmtVal(hi,c.fmt)+'</span></span><div class="sens-track" aria-hidden="true">'+bar(Math.min(a,b,0))+bar(Math.max(a,b,0))+'</div><span>'+signedEur(Math.min(a,b))+' / '+signedEur(Math.max(a,b))+'</span></div>').join('');
+}
+function selectYear(i){selectedYear=i;drawActiveChart(currentResults);drawYear(currentResults);}
+function drawReadout(o){
+  const i=selectedYear, sites=o.closing.mfg[i]+o.closing.cap[i]+o.closing.colo[i];
+  const detail=chartMode==='cash'?'Year-end cash '+eur(o.cash[i])+' · annual cash flow '+eur(o.cf[i]):chartMode==='sites'?Math.round(sites)+' sites under management · '+Math.round(o.newSites[i])+' new sites':'Revenue '+eur(o.revTotal[i])+' · EBITDA '+eur(o.ebitda[i]);
+  document.getElementById('chartReadout').innerHTML='<strong>'+o.years[i]+'</strong> · '+detail;
+}
+function drawActiveChart(o){
+  if(!o)return;
+  document.querySelectorAll('[data-chart]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.chart===chartMode)));
+  const svg=document.getElementById('chart'), title=document.getElementById('chartHeading'), lead=document.getElementById('chartLead'), legend=document.getElementById('chartLegend');
+  if(chartMode==='revenue'){
+    title.textContent='Revenue and EBITDA';lead.textContent='Revenue by segment with EBITDA. Select a year to inspect the numbers.';legend.innerHTML=revenueLegend;svg.setAttribute('aria-label','Revenue by segment and EBITDA, 2027 to 2031');drawChart(o);
+    const x=64+(selectedYear+.5)*(760-64-16)/5;
+    svg.insertAdjacentHTML('beforeend','<rect x="'+(x-42)+'" y="12" width="84" height="288" rx="8" fill="none" stroke="#C8F23C" stroke-opacity=".6" stroke-dasharray="4 5" pointer-events="none"/>');
+    return;
+  }
+  const isCash=chartMode==='cash';
+  title.textContent=isCash?'Cash flow and funding':'Sites under management';
+  lead.textContent=isCash?'Year-end balances after planned funding, cumulative cash flow before funding, and annual cash flow. Negative cash indicates an additional funding gap.':'Closing active sites by segment and new site acquisitions. Fractional model site counts are displayed rounded.';
+  const sumSites=o.years.map((_,i)=>o.closing.mfg[i]+o.closing.cap[i]+o.closing.colo[i]);
+  const bars=isCash?[{name:'Annual cash flow',values:o.cf,color:'#76c5e1'}]:[{name:'Factories',values:o.closing.mfg,color:'#F2F5F7'},{name:'Captive AI',values:o.closing.cap,color:'#76c5e1'},{name:'Colocation',values:o.closing.colo,color:'#597b9a'}];
+  const lines=isCash?[{name:'Cash after planned funding',values:o.cash,color:'#C8F23C'},{name:'Cumulative cash before funding',values:o.cumCf,color:'#FF8A7A'}]:[{name:'New sites',values:o.newSites,color:'#C8F23C'}];
+  const vals=[...(isCash?o.cf:sumSites),...lines.flatMap(a=>a.values)], lo=Math.min(0,...vals), hi=Math.max(1,...vals), span=hi-lo;
+  const min=lo<0?lo-span*.1:0,max=hi+span*.1,W=760,H=340,L=64,R=16,T=18,B=40,slot=(W-L-R)/5,x=i=>L+(i+.5)*slot,y=v=>T+(max-v)/(max-min)*(H-T-B),fmt=isCash?eur:v=>String(Math.round(v)),tick=isCash?axisEur:v=>String(Math.round(v));
+  let out='<rect x="'+(x(selectedYear)-42)+'" y="12" width="84" height="288" rx="8" fill="#C8F23C" opacity=".06"/>';
+  const step=niceStep((max-min)/6);
+  for(let v=Math.ceil(min/step)*step;v<=max;v+=step)out+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#23405E"/><text x="'+(L-8)+'" y="'+(y(v)+4)+'" text-anchor="end" fill="#A9BCCF" font-size="12">'+tick(v)+'</text>';
+  out+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="#A9BCCF" stroke-dasharray="4 4"/>';
+  for(let i=0;i<5;i++){
+    let bottom=0;
+    for(const b of bars){const val=b.values[i],top=bottom+val;out+='<rect x="'+(x(i)-24)+'" y="'+Math.min(y(bottom),y(top))+'" width="48" height="'+Math.abs(y(bottom)-y(top))+'" rx="2" fill="'+b.color+'"><title>'+b.name+' '+o.years[i]+': '+fmt(val)+'</title></rect>';bottom=top;}
+    out+='<text x="'+x(i)+'" y="'+(H-14)+'" text-anchor="middle" fill="#A9BCCF" font-size="13">'+o.years[i]+'</text>';
+    if(!isCash)out+='<text x="'+x(i)+'" y="'+(y(sumSites[i])-7)+'" text-anchor="middle" fill="#F2F5F7" font-size="13">'+fmt(sumSites[i])+'</text>';
+  }
+  for(const l of lines){out+='<polyline points="'+l.values.map((v,i)=>x(i)+','+y(v)).join(' ')+'" fill="none" stroke="'+l.color+'" stroke-width="3.5" stroke-linejoin="round"/>';l.values.forEach((v,i)=>{out+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="'+(i===selectedYear?6:4)+'" fill="#07172A" stroke="'+l.color+'" stroke-width="2.5"><title>'+l.name+' '+o.years[i]+': '+fmt(v)+'</title></circle>';});}
+  svg.setAttribute('aria-label',title.textContent+', 2027 to 2031');svg.innerHTML=out;
+  legend.innerHTML=[...bars,...lines].map(v=>'<span><i style="background:'+v.color+';border-color:'+v.color+'"></i>'+v.name+'</span>').join('');
+}
+
+document.querySelectorAll('.cases button').forEach(b=>b.addEventListener('click',()=>{
+  activeCase=b.dataset.case; state=Object.assign({}, FIXED, CASES[activeCase]); render();
+}));
+document.getElementById('reset').addEventListener('click',()=>{ activeCase='Base'; state=Object.assign({},BASE); render(); });
+restoreScenario();
+buildControls();
+document.getElementById('yearSelect').innerHTML=[2027,2028,2029,2030,2031].map(y=>'<button type="button" aria-pressed="false" data-year="'+y+'">'+y+'</button>').join('');
+document.querySelectorAll('#yearSelect button').forEach((b,i)=>b.addEventListener('click',()=>selectYear(i)));
+document.getElementById('chart').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect();const x=(e.clientX-r.left)*760/r.width;selectYear(Math.max(0,Math.min(4,Math.floor((x-64)/((760-64-16)/5)))));});
+document.getElementById('shareScenario').addEventListener('click',shareScenario);
+document.getElementById('exportCsv').addEventListener('click',exportCsv);
+window.addEventListener('hashchange',()=>{state=Object.assign({},BASE);activeCase='Base';restoreScenario();render();});
+document.querySelectorAll('[data-chart]').forEach(b=>b.addEventListener('click',()=>{chartMode=b.dataset.chart;drawActiveChart(currentResults);drawReadout(currentResults);}));
+document.getElementById('sensMetric').addEventListener('change',()=>drawSensitivity(currentResults));
+document.getElementById('compareTable').addEventListener('click',e=>{const b=e.target.closest('button[data-load]');if(!b)return;activeCase=b.dataset.load;state=Object.assign({},FIXED,CASES[activeCase]);render();});
+function setMobileOpen(open){const aside=document.getElementById('assumptions'), b=document.getElementById('toggleAssumptions');aside.classList.toggle('mobile-collapsed',!open);b.setAttribute('aria-expanded',String(open));b.textContent=open?'Hide assumptions':'Edit 14 assumptions';}
+document.getElementById('toggleAssumptions').addEventListener('click',()=>setMobileOpen(document.getElementById('assumptions').classList.contains('mobile-collapsed')));
+document.getElementById('showResults').addEventListener('click',()=>{setMobileOpen(false);document.getElementById('results').scrollIntoView({block:'start'});});
+render();
+</script>
+</body>
+</html>

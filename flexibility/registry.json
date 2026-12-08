@@ -1,0 +1,1575 @@
+{
+  "as_of": "2026-11-24",
+  "scope": "Global research register: EU-27, Great Britain, Norway, Switzerland, Australia and United States; public map includes additional unverified countries and territories.",
+  "countries": [
+    {
+      "code": "AT",
+      "name": "Austria",
+      "priority": "priority",
+      "status": "related_connection_policy",
+      "mechanism": "European Commission identifies flexible connection agreements or related arrangements in operation; demand-side eligibility and application route not verified.",
+      "regulator": "E-Control",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Operator-specific demand-side eligibility not yet verified.",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "European Commission 2025 guidance: flexible connection agreements, section and Table 5",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
+          "verified": true
+        },
+        {
+          "title": "E-Control official site (policy needs verification)",
+          "url": "https://www.e-control.at/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Commission guidance 2025; current local implementation unverified",
+      "caveats": "Commission reports flexible arrangements of varying scope; this is not evidence of an active demand-side import product or a specific connection right.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "priority": "priority",
+      "status": "pilot_transitional",
+      "mechanism": "Vlaanderen: Fall-Back Flex; future flexible aansluitingsovereenkomsten",
+      "regulator": "Vlaamse Nutsregulator (Flanders); CREG federally; other regions have separate rules.",
+      "operator": "Fluvius distribution in Flanders; Elia local transmission/transmission, region-specific regulator",
+      "eligibility": "Businesses in constrained grid zones; transitional Fall-Back Flex application depends on regulator-approved zone process and market test.",
+      "process": [
+        "Determine the site region and operator (Fluvius, Elia or other) and request a connection-capacity study.",
+        "For a Flemish constrained connection, ask Fluvius whether the site is eligible for Fall-Back Flex and request the published zonefiche.",
+        "Verify required local market inquiry and any existing technical/legal approval for that area before negotiating flexible limits.",
+        "Ask for activation priority, expected temporary restrictions and transition to the final flexible connection agreement; cost and control must be site-specific."
+      ],
+      "requirements": "Flexible demand reduction at operator request in congested zones; concrete telemetry, priority and contract terms remain operator-specific.",
+      "costs": "Transitional product conditions and transition to future flexible agreements are not fully known; do not quote tariff savings without a draft offer.",
+      "next_action": "Contact Fluvius about published zonefiche for a real Flanders business connection.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "Vlaamse Nutsregulator: 2026 flexible-connections framework",
+          "url": "https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/netbeheer/netcongestie",
+          "verified": true
+        },
+        {
+          "title": "Vlaamse Nutsregulator: Fall-Back Flex transparency obligations",
+          "url": "https://www.vlaamsenutsregulator.be/publicaties/besl-2026-33",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "https://www.fluvius.be/nl/veelgestelde-vragen/netcongestie",
+      "source_effective_date": "Unverified",
+      "caveats": "Belgium has multiple regional regulators; Flemish 2026 framework is not automatically nationwide. Fluvius contract update in Aug 2026 does not itself mean all future flexible contract templates are approved.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Fall-Back Flex dossier: zone-level qualification, power-reduction schedule, negotiation of restrictions and acceptance-test plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "priority": "coverage",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "EWRC",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "EWRC official site (policy needs verification)",
+          "url": "https://www.dker.bg/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "priority": "coverage",
+      "status": "related_connection_policy",
+      "mechanism": "European Commission identifies flexible connection agreements or related arrangements in operation; demand-side eligibility and application route not verified.",
+      "regulator": "HERA",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Operator-specific demand-side eligibility not yet verified.",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "European Commission 2025 guidance: flexible connection agreements, section and Table 5",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
+          "verified": true
+        },
+        {
+          "title": "HERA official site (policy needs verification)",
+          "url": "https://www.hera.hr/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Commission guidance 2025; current local implementation unverified",
+      "caveats": "Commission reports flexible arrangements of varying scope; this is not evidence of an active demand-side import product or a specific connection right.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "priority": "coverage",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "CERA",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "CERA official site (policy needs verification)",
+          "url": "https://www.cera.org.cy/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "priority": "priority",
+      "status": "related_connection_policy",
+      "mechanism": "European Commission identifies flexible connection agreements or related arrangements under test or legal preparation; demand-side eligibility and application route not verified.",
+      "regulator": "ERÚ",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Operator-specific demand-side eligibility not yet verified.",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "European Commission 2025 guidance: flexible connection agreements, section and Table 5",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
+          "verified": true
+        },
+        {
+          "title": "ERÚ official site (policy needs verification)",
+          "url": "https://eru.gov.cz/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Commission guidance 2025; current local implementation unverified",
+      "caveats": "Commission reports flexible arrangements of varying scope; this is not evidence of an active demand-side import product or a specific connection right.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "priority": "priority",
+      "status": "operational_products",
+      "mechanism": "Begrænset netadgang (BNA) — limited grid access for demand",
+      "regulator": "Forsyningstilsynet",
+      "operator": "Radius Elnet in Copenhagen/North Zealand area; other DSOs or Energinet for relevant nodes",
+      "eligibility": "Radius BNA for new or additional demand with at least a 10 kV connection level; not a conversion of existing firm rights.",
+      "process": [
+        "Identify whether the site is in the Radius service area and qualifies for a connection voltage of at least 10 kV.",
+        "Use the standard Radius connection request but explicitly select BNA; provide location, ownership, device data and actual required kW, using standard guidance Annex 1.",
+        "Radius screens a feasible connection node and sets the expected restriction framework; coordinate the technical interface, metering, signals and remote limit control.",
+        "Sign a separate BNA connection agreement; complete installation form (ISB), connection equipment, end-to-end communication and proof before energisation."
+      ],
+      "requirements": "Radius can remotely restrict 0–100% of BNA nominal power without advance notice. Customer supplies interface, communications, site protection and fail-safe load-control.",
+      "costs": "Reduced connection contribution relative to full access, but user pays site cable, metering, signalling, study/connection work and ongoing tariffs; bears curtailment risk.",
+      "next_action": "Contact Radius with a real 10 kV+ site and request a BNA node and technical signal specification.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "Radius Elnet BNA application and operating conditions",
+          "url": "https://radiuselnet.dk/ny-tilslutning/tilslutning/typer-af-tilslutninger/begraenset-netadgang/",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "A new or expanded installation eligible for at least 10 kV connection, with flexible power draw; Radius has specific rules.",
+      "application_form": "https://radiuselnet.dk/ny-tilslutning/tilslutning/typer-af-tilslutninger/begraenset-netadgang/",
+      "source_effective_date": "Current Radius operational BNA product (accessed 23 Nov 2026)",
+      "caveats": "BNA does not guarantee any nonzero capacity or availability hours; 0 MW possible indefinitely. Radius-specific product is not proof that all Denmark DSOs offer the same agreement.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "BNA feasibility and commissioning: 0–100% limit-following control, safe load shedding, telemetry and financial risk model; dispatch proof against undefined-length restrictions.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Does this site qualify for 10 kV+ BNA and at what location?",
+        "Technical signal list and control link requirements",
+        "Expected restriction frequency and alternative full-access timeline"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "priority": "coverage",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "Konkurentsiamet",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "Konkurentsiamet official site (policy needs verification)",
+          "url": "https://www.konkurentsiamet.ee/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "priority": "priority",
+      "status": "verified_connection_process",
+      "mechanism": "Fingrid ≥2 MW connection-agreement application (not evidence of a flexible transport right)",
+      "regulator": "Energiavirasto",
+      "operator": "Fingrid approval even via regional/distribution grid for qualifying capacity; local network company files upstream if needed",
+      "eligibility": "Nationwide ≥2 MW consumption, production and storage projects; lower threshold may apply regionally.",
+      "process": [
+        "Prepare a legally valid land-use plan and construction/building permit before applying.",
+        "Where ≥2 MW, submit the Fingrid connection-agreement application with the electricity-demand information and connection point; DSO-connected projects go through the network company.",
+        "Supply valid high-voltage line permits when a new ≥110 kV line is involved.",
+        "Conclude the agreement within two months after Fingrid response; separately ask whether the site can operate with a flexible import restriction."
+      ],
+      "requirements": "Evidence of site permits and MW; actual non-firm control and availability are not established by this application guidance.",
+      "costs": "Fingrid connection-agreement application itself is free; connection and construction fees separate.",
+      "next_action": "Find an active Finnish ≥2 MW application and ask Fingrid/DSO whether a non-firm import option exists.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "Fingrid May 2026 agreement application requirements",
+          "url": "https://www.fingrid.fi/en/grid/grid-connection-agreement-phases/uusi-liityntakysely/connection-agreement-application/",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "https://www.fingrid.fi/en/grid/grid-connection-agreement-phases/uusi-liityntakysely/connection-agreement-application/",
+      "source_effective_date": "Unverified",
+      "caveats": "The 2 MW approval threshold is NOT a 2 MW non-firm-product threshold. Conditional project milestone contracts are not evidence of curtailable import rights.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "priority": "priority",
+      "status": "related_connection_policy",
+      "mechanism": "European Commission identifies flexible connection agreements or related arrangements under test or legal preparation; demand-side eligibility and application route not verified.",
+      "regulator": "CRE",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Operator-specific demand-side eligibility not yet verified.",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "European Commission 2025 guidance: flexible connection agreements, section and Table 5",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
+          "verified": true
+        },
+        {
+          "title": "CRE official site (policy needs verification)",
+          "url": "https://www.cre.fr/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Commission guidance 2025; current local implementation unverified",
+      "caveats": "Commission reports flexible arrangements of varying scope; this is not evidence of an active demand-side import product or a specific connection right.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "priority": "priority",
+      "status": "operator_conditional",
+      "mechanism": "Flexible Netzanschlussvereinbarung (FCA), EnWG §17(2b)",
+      "regulator": "Bundesnetzagentur",
+      "operator": "Relevant DSO or TSO for the site",
+      "eligibility": "Consumer and storage flexible import connections are addressed; operator is not generally obliged to offer one.",
+      "process": [
+        "Identify grid operator, connection voltage, applicant/site rights, firm power, peak MW and hourly demand.",
+        "Request a conventional grid-connection study and explicitly ask about an FCA under §17(2b) EnWG.",
+        "Offer static or dynamic import caps, a proposed controlled-load plan and proof strategy.",
+        "Agree restrictions, physical control point, duration, test procedure and charges; obtain operator acceptance before claiming capacity."
+      ],
+      "requirements": "Static/dynamic restricted import power; technical implementation is project- and network-specific.",
+      "costs": "Operator offer required; no general acceptance obligation or universal fee published in cited regulator guidance.",
+      "next_action": "Target customers refused firm demand capacity and request FCA assessment from their operator.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "Bundesnetzagentur: consumer/storage flexible connections",
+          "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Netzanschluss/start.html",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Netzanschluss/artikel.html",
+      "source_effective_date": "EnWG §17(2b); BNetzA consumer FAQ updated 19 June 2026",
+      "caveats": "The operator may offer FCA; there is no blanket legal obligation to offer one. A refusal should be grounded in network security and actual conditions.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Signed site/control-point enquiry and electrical one-line",
+        "MW import/export, hourly demand, operating schedule and desired full-power date",
+        "Static or dynamic cap proposal and controlled asset list",
+        "Control fail-safe and metering boundary documentation"
+      ],
+      "unknowns": [
+        "At which local node does the operator lack firm capacity?",
+        "What static or dynamic cap and expiry date will operator accept?",
+        "Is the offered connection below 110 kV or a transmission case?"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "priority": "coverage",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "RAAEY",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "RAAEY official site (policy needs verification)",
+          "url": "https://www.raaey.gr/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "priority": "priority",
+      "status": "related_connection_policy",
+      "mechanism": "European Commission identifies flexible connection agreements or related arrangements in operation; demand-side eligibility and application route not verified.",
+      "regulator": "MEKH",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Operator-specific demand-side eligibility not yet verified.",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "European Commission 2025 guidance: flexible connection agreements, section and Table 5",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
+          "verified": true
+        },
+        {
+          "title": "MEKH official site (policy needs verification)",
+          "url": "https://www.mekh.hu/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Commission guidance 2025; current local implementation unverified",
+      "caveats": "Commission reports flexible arrangements of varying scope; this is not evidence of an active demand-side import product or a specific connection right.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "priority": "priority",
+      "status": "operational_products",
+      "mechanism": "ESB Networks Dynamic Flexible Demand Connection: firm maximum import capacity plus temporary flexible import capacity.",
+      "regulator": "CRU",
+      "operator": "ESB Networks (distribution); EirGrid for transmission",
+      "eligibility": "Businesses seeking new or increased import capacity in constrained ESB Networks areas; offer subject to assessment. Separate CRU data-centre rules may apply.",
+      "process": [
+        "Identify the site, distribution or transmission connection level and existing maximum import capacity (MIC).",
+        "Submit the standard new connection or MIC increase application to ESB Networks.",
+        "Register interest in a flexible demand connection using the separate ESB form.",
+        "Demonstrate the ability to reduce demand when instructed and review the operator offer, firm MIC and terms."
+      ],
+      "requirements": "Demonstrate demand reduction to firm MIC when instructed; agree site-specific curtailment, communications and evidence requirements. New data-centre projects must also satisfy applicable CRU policy.",
+      "costs": "Site-specific connection charges and flexibility economics; no universal discount verified.",
+      "next_action": "Submit a normal connection or MIC increase enquiry, then register flexible-demand interest.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "ESB Networks: Flexible Demand Connections",
+          "url": "https://www.esbnetworks.ie/services/optimise-my-energy-use/beat-the-peak-programme/commercial/flexible-demand-connections",
+          "verified": true
+        },
+        {
+          "title": "ESB Networks: registration of interest",
+          "url": "https://www.esbnetworks.ie/services/optimise-my-energy-use/beat-the-peak-programme/commercial/flexible-demand-connections/flexible-demand-connections-form",
+          "verified": true
+        },
+        {
+          "title": "CRU decision: new electricity connection policy for data centres, 12 Dec 2025",
+          "url": "https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "https://www.esbnetworks.ie/services/optimise-my-energy-use/beat-the-peak-programme/commercial/flexible-demand-connections/flexible-demand-connections-form",
+      "source_effective_date": "Published offering; commencement date not verified",
+      "caveats": "Temporary until network reinforcement; registering interest is not an offer. The CRU data-centre decision is a separate framework and must not be bypassed.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Firm/flexible MIC sizing, demand-reduction evidence, control and telemetry plan; separate data-centre policy compliance where applicable.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Site-level flexible MW and firm MIC",
+        "Curtailment frequency, duration, notice and control requirements",
+        "Connection offer, price and reinforcement schedule"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "priority": "priority",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "ARERA",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "ARERA official site (policy needs verification)",
+          "url": "https://www.arera.it/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "priority": "coverage",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "SPRK",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "SPRK official site (policy needs verification)",
+          "url": "https://www.sprk.gov.lv/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "priority": "coverage",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "VERT",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "VERT official site (policy needs verification)",
+          "url": "https://www.vert.lt/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "priority": "coverage",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "ILR",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "ILR official site (policy needs verification)",
+          "url": "https://www.ilr.lu/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "priority": "coverage",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "REWS",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "REWS official site (policy needs verification)",
+          "url": "https://www.rews.org.mt/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "priority": "priority",
+      "status": "operational_products",
+      "mechanism": "Alternatieve transportrechten: volledig variabel (WTR), tijdsduurgebonden (TDTR), tijdsblokgebonden (TBTR)",
+      "regulator": "ACM",
+      "operator": "DSO for distribution, TenneT for transmission",
+      "eligibility": "Product and eligible network differ: WTR in congested networks; TDTR large transmission users; TBTR large distribution users.",
+      "process": [
+        "Identify the site DSO/TenneT, connection location, requested transport MW and whether the network is congested.",
+        "Request a firm transport-capacity offer and explicitly request the applicable alternative transport right WTR, TDTR or TBTR.",
+        "Provide a forecast of hourly utilisation, controllable loads and ability to operate within variable or time-block rights.",
+        "Review operator-issued hours/capacity limits, tariff, meter data and contract terms before relying on non-firm transport."
+      ],
+      "requirements": "WTR: operator announces available import hours/capacity no later than prior day. TDTR: transport right at least 85% of annual hours. TBTR: pre-agreed distribution time blocks.",
+      "costs": "ACM 11 Nov 2026 describes approximately 50% lower tariff for WTR and TDTR; verify actual tariff and contract at the site.",
+      "next_action": "Ask a congested-area DSO which alternative transport right is available for a specific large-load customer.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "ACM overview of grid congestion measures (11 Nov 2026), pp. 4–5",
+          "url": "https://www.acm.nl/system/files/documents/overzicht-netcongestiemaatregelen-update-11-november-2026.pdf",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "https://www.netbeheernederland.nl/",
+      "source_effective_date": "WTR in congested areas since 2024; TDTR since April 2025; ACM review 11 Nov 2026",
+      "caveats": "Availability of an alternative transport right depends on congested area, grid level and operator. Do not confuse an alternative transport right with a physical connection permit.",
+      "buyer": "High-load flexible data centre or e-boiler site with a Dutch DSO/TenneT transport-right bottleneck.",
+      "gridpass_package": "Transport-right selector with cost/risk model across WTR/TDTR/TBTR, hourly limit-following proof, asset-level dispatch and contract negotiations.",
+      "prerequisites": [
+        "Site EAN/connection point and power request",
+        "Existing transport rights and congestion-area status",
+        "Load profile, curtailment tolerance and storage plan",
+        "Commercial comparison to firm-right waiting period"
+      ],
+      "unknowns": [
+        "Which rights are offered at this connection point?",
+        "Operator-issued hour/capacity schedule and how far in advance",
+        "Tariff reductions and interrupted-operations costs for the proposed rights"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "priority": "priority",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "URE",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "URE official site (policy needs verification)",
+          "url": "https://www.ure.gov.pl/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "priority": "priority",
+      "status": "related_connection_policy",
+      "mechanism": "European Commission identifies flexible connection agreements or related arrangements in operation; demand-side eligibility and application route not verified.",
+      "regulator": "ERSE",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Operator-specific demand-side eligibility not yet verified.",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "European Commission 2025 guidance: flexible connection agreements, section and Table 5",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
+          "verified": true
+        },
+        {
+          "title": "ERSE official site (policy needs verification)",
+          "url": "https://www.erse.pt/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Commission guidance 2025; current local implementation unverified",
+      "caveats": "Commission reports flexible arrangements of varying scope; this is not evidence of an active demand-side import product or a specific connection right.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "priority": "coverage",
+      "status": "related_connection_policy",
+      "mechanism": "European Commission identifies flexible connection agreements or related arrangements in operation; demand-side eligibility and application route not verified.",
+      "regulator": "ANRE",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Operator-specific demand-side eligibility not yet verified.",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "European Commission 2025 guidance: flexible connection agreements, section and Table 5",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
+          "verified": true
+        },
+        {
+          "title": "ANRE official site (policy needs verification)",
+          "url": "https://www.anre.ro/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Commission guidance 2025; current local implementation unverified",
+      "caveats": "Commission reports flexible arrangements of varying scope; this is not evidence of an active demand-side import product or a specific connection right.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "priority": "coverage",
+      "status": "related_connection_policy",
+      "mechanism": "European Commission identifies flexible connection agreements or related arrangements under test or legal preparation; demand-side eligibility and application route not verified.",
+      "regulator": "ÚRSO",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Operator-specific demand-side eligibility not yet verified.",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "European Commission 2025 guidance: flexible connection agreements, section and Table 5",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
+          "verified": true
+        },
+        {
+          "title": "ÚRSO official site (policy needs verification)",
+          "url": "https://www.urso.gov.sk/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Commission guidance 2025; current local implementation unverified",
+      "caveats": "Commission reports flexible arrangements of varying scope; this is not evidence of an active demand-side import product or a specific connection right.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "priority": "coverage",
+      "status": "related_connection_policy",
+      "mechanism": "European Commission identifies flexible connection agreements or related arrangements under test or legal preparation; demand-side eligibility and application route not verified.",
+      "regulator": "Energy Agency",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Operator-specific demand-side eligibility not yet verified.",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "European Commission 2025 guidance: flexible connection agreements, section and Table 5",
+          "url": "https://eur-lex.europa.eu/eli/C/2025/6703/oj/eng",
+          "verified": true
+        },
+        {
+          "title": "Energy Agency official site (policy needs verification)",
+          "url": "https://www.agen-rs.si/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Commission guidance 2025; current local implementation unverified",
+      "caveats": "Commission reports flexible arrangements of varying scope; this is not evidence of an active demand-side import product or a specific connection right.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "priority": "priority",
+      "status": "regulated_future",
+      "mechanism": "Permisos de acceso flexibles de la demanda: Types 0, 1, 2, 3",
+      "regulator": "CNMC",
+      "operator": "Relevant local DSO, or Red Eléctrica for transmission demand",
+      "eligibility": "Type 2 applies to distribution connected flexible capacity above 1 MW; type and voltage/location restrictions differ.",
+      "process": [
+        "Secure applicant/site rights, cadastral identification, required MW and a site-specific firm-versus-flexible demand profile.",
+        "Identify the responsible DSO (or Red Eléctrica for transmission) and review connection capacity data; the map does not reserve a permit.",
+        "Submit the official access/connection permit request with the selected flexible permit type, technical project and evidence of flexibility.",
+        "Operator evaluates grid capacity and technical conditions, issues the applicable economic and connection terms; arrange control/telemetry conformity evidence before operation."
+      ],
+      "requirements": "Type 2: flexible component >1 MW; local management, telemetry, remote disconnection and conformity assessment. Response windows depend on control instruction category.",
+      "costs": "New demand-capacity reservation charging rules and network works may apply; calculate per site.",
+      "next_action": "Prepare a pilot candidate for March 2027 Type 0/1/3 applications; ask the local DSO about earlier Type 2 readiness.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "CNMC resolution RDC/DE/003/25 (30 July 2026)",
+          "url": "https://www.cnmc.es/expedientes/rdcde00325",
+          "verified": true
+        },
+        {
+          "title": "CNMC explanation and rollout dates",
+          "url": "https://www.cnmc.es/en/node/422002?back=news",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Authorized holder/developer of a demand installation that satisfies Spanish site and access-permit requirements.",
+      "application_form": "https://www.ree.es/en/activities/network-access-connection",
+      "source_effective_date": "1 September 2026; general Type 0/1/3 application availability: 1 March 2027",
+      "caveats": "Type 2 opening depends on the DSO (no later than 1 Jan 2028). A published capacity map does not create a right to connect. Type 3 has temporary site-specific restrictions.",
+      "buyer": "Spanish data centre or industrial project needing a staged 1–20 MW connection.",
+      "gridpass_package": "Permitting and technical-compliance package: 8760-hour load dispatch, firm/flexible split, Type 2 limit-following simulation, controller specification, event-log schema, conformity test plan.",
+      "prerequisites": [
+        "Cadastral/site and applicant-right evidence",
+        "Technical project and existing/expected electricity demand",
+        "Firm and flexible MW requested by permit type",
+        "DSO/TSO requirements for storage and remote control",
+        "Technical/economic connection proposal and applicable reservation charges"
+      ],
+      "unknowns": [
+        "Which DSO currently accepts Type 2 and from what published date?",
+        "Flexible MW actually allocable at the project location",
+        "Whether third-party conformity assessment and control-interface test can be arranged"
+      ],
+      "applicability": "Demand import: type 0/1/2/3 permit system; distinguish transmission from distribution.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "priority": "priority",
+      "status": "operator_conditional",
+      "mechanism": "Villkorade anslutningsavtal",
+      "regulator": "Energimarknadsinspektionen",
+      "operator": "Local electricity network company; transmission cases via Svenska kraftnät",
+      "eligibility": "A conditional arrangement is possible where the operator has a lawful approved method; not guaranteed for any site.",
+      "process": [
+        "Submit a regular load connection application with site, requested MW, operating profile and target date to the relevant network company.",
+        "Propose a site-specific conditional import limit and firm/non-firm split, with controllable loads and fallback behavior.",
+        "Ask if the operator has Ei-approved method for conditional terms and whether the operator can use it for this network constraint.",
+        "Negotiate the curtailment trigger, duration, telemetry, notice, exit conditions, cost and acceptance tests before executing the connection agreement."
+      ],
+      "requirements": "Approved operator methodology and enforceable limits; exact telemetry, response times and restriction schedule depend on contract.",
+      "costs": "No automatic tariff discount or accelerated date; operator sets site-specific connection terms.",
+      "next_action": "Find a Swedish customer already in a connection queue and request conditional feasibility from its DSO.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "Ei guidance on conditional connection agreements (reviewed 13 Aug 2026)",
+          "url": "https://ei.se/bransch/anslutning/villkorade-anslutningsavtal",
+          "verified": true
+        },
+        {
+          "title": "Ei July 2026 revised position",
+          "url": "https://ei.se/om-oss/nyheter/2026/2026-07-02-stallningstagande-om-villkorade-anslutningsavtal-har-uppdaterats",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Large electricity consumer/developer through its local network company; Ei does not allocate capacity to the applicant.",
+      "application_form": "https://www.vattenfalleldistribution.se/foretag/elnatsanslutning/storre-anslutning/",
+      "source_effective_date": "Ei position revised 2 July 2026; operator-specific approved method prerequisite",
+      "caveats": "Ei method approval does NOT by itself let an operator use conditional connections. Operator must demonstrate market-based alternatives are unsuitable; details depend on site and voltage.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Which relevant Swedish operator has an approved method for this exact bottleneck?",
+        "Whether market-based flexibility is feasible before conditional restrictions",
+        "Available constrained-hour profile, response-time, exit date and reserved power"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom (Great Britain)",
+      "priority": "priority",
+      "status": "operational_products",
+      "mechanism": "Curtailable demand connection (DCUSA Schedule 2D); DNO-specific DERMS-managed thermal import limits or predefined profiles.",
+      "regulator": "Ofgem",
+      "operator": "Local DNO; UK Power Networks offers thermal import and profiled connections",
+      "eligibility": "Demand sites causing distribution import constraints; eligibility and curtailment conditions depend on DNO. Northern Ireland is a separate regime.",
+      "process": [
+        "Identify the relevant DNO and site import constraint.",
+        "Submit a demand connection enquiry and ask for a curtailable or profiled import offer.",
+        "Review firm capacity, curtailment limits and any reinforcement end date.",
+        "Agree DERMS interface, commissioning tests and commercial terms with the DNO."
+      ],
+      "requirements": "Comply with DNO import limit/profile and applicable DERMS controls; validate protected loads, metering and curtailment response.",
+      "costs": "Site-specific offer; government guidance notes non-firm curtailment is not compensated.",
+      "next_action": "Ask the DNO for an import-side curtailable offer and curtailment assessment.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "UK Power Networks DSO: Curtailment and DERMS",
+          "url": "https://dso.ukpowernetworks.co.uk/curtailment-and-derms",
+          "verified": true
+        },
+        {
+          "title": "UK government: Connections Action Plan",
+          "url": "https://www.gov.uk/government/publications/electricity-networks-connections-action-plan/connections-action-plan-speeding-up-connections-to-the-electricity-network-across-great-britain",
+          "verified": true
+        },
+        {
+          "title": "Electricity North West: Flexible connections",
+          "url": "https://www.enwl.co.uk/get-connected/apply-for-a-new-connection/flexible-connections/",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "https://dso.ukpowernetworks.co.uk/curtailment-and-derms",
+      "source_effective_date": "Curtailable access arrangements from 1 April 2023",
+      "caveats": "Great Britain only; not a guarantee of a route in Northern Ireland or every DNO region.",
+      "buyer": "Data-centre project with credible site control and a delayed or conditional grid connection offer.",
+      "gridpass_package": "Compare firm, profiled and dynamically curtailable import; model curtailment and provide control evidence.",
+      "prerequisites": [
+        "Site control and realistic project milestone evidence",
+        "Site connection voltage and DNO or NESO interface",
+        "Load demand and power ramp-up schedule",
+        "Ability to accept non-firm load limits"
+      ],
+      "unknowns": [
+        "Site-specific DNO offer and flexible MW",
+        "Curtailment limit, profile and reinforcement end date",
+        "DERMS integration and charging terms"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "priority": "priority",
+      "status": "operator_conditional",
+      "mechanism": "Tilknytning med vilkår om utkobling / begrensning i forbruket",
+      "regulator": "RME",
+      "operator": "Local nettselskap; coordinate with all affected upstream operators (including Statnett where relevant)",
+      "eligibility": "Load consumers and producers may agree conditional interruption or limits when operationally safe; neither side can require it alone.",
+      "process": [
+        "Apply to the local nettselskap for the demand connection or MW increase, disclosing construction plans and forecast load.",
+        "Ask for an alternative tilknytning med vilkår where the requested firm capacity would require network expansion.",
+        "Propose explicit trigger cases for interruption or consumption limits and identify safety-critical exclusions, telemetry and operators affected.",
+        "Negotiate mutually agreed conditions, network contribution, duration and curtailment evidence; operator must deem the arrangement operationally safe."
+      ],
+      "requirements": "Contract must clearly state concrete cases for disconnection or restriction, rights and duties; site-specific engineering determines control method.",
+      "costs": "Network construction contribution (anleggsbidrag) may still apply. NVE says no compensation is owed to load customers for agreed restriction/interruption.",
+      "next_action": "Identify an industrial load with a delayed DSO offer; ask the nettselskap for a conditional disconnection/restriction alternative.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "NVE demand connection rules and optional conditional terms",
+          "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroemnettet/regler-for-tilknytning-av-forbruk-og-produksjon-av-stroem-til-stroemnettet/",
+          "verified": true
+        },
+        {
+          "title": "NVE: conditional outage/restriction and no compensation",
+          "url": "https://www.nve.no/reguleringsmyndigheten/regulering/nettvirksomhet/nettilknytning/dette-er-tilknytningsplikten/",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "https://www.nve.no/reguleringsmyndigheten/kunde/stroemnettet/regler-for-tilknytning-av-forbruk-og-produksjon-av-stroem-til-stroemnettet/",
+      "source_effective_date": "Unverified",
+      "caveats": "Voluntary agreement, not a right to capacity. Do not confuse lower-tariff interruptible consumption with a connection agreement.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Norwegian conditional-connection application with operator-side restriction cases and zero-compensation risk model.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "priority": "coverage",
+      "status": "not_verified",
+      "mechanism": "Demand-side flexible connection route not yet verified",
+      "regulator": "ElCom",
+      "operator": "Determine by site and connection voltage (DSO or TSO).",
+      "eligibility": "Not verified",
+      "process": [
+        "Identify the site address, voltage and responsible distribution or transmission operator.",
+        "Submit a standard demand-connection enquiry with requested MW, target commissioning date and hourly load profile.",
+        "Ask the operator in writing whether it can offer a conditional, non-firm or time-limited import capacity allocation.",
+        "Do not rely on flexible capacity until the operator confirms the applicable contractual mechanism and technical conditions."
+      ],
+      "requirements": "Verify local curtailment, telemetry, metering, response time and certification with the operator.",
+      "costs": "Tariffs, securities, network works and timetable are site-specific; unverified.",
+      "next_action": "Find a site-specific DSO/TSO application route and confirm an active demand-side flexible product.",
+      "updated": "2026-11-23",
+      "sources": [
+        {
+          "title": "ElCom official site (policy needs verification)",
+          "url": "https://www.elcom.admin.ch/",
+          "verified": false
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "",
+      "source_effective_date": "Unverified",
+      "caveats": "A connection enquiry does not reserve flexible capacity. No active demand-side non-firm product verified for this country.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Site-capacity pre-screen: protected-load map, 8760-hour import schedule, firm/non-firm MW split, contingency response model, control architecture and evidence plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Whether a demand-side conditional/non-firm capacity product is approved and actually offered",
+        "Operator-specific contract template, application route, price and timeline",
+        "Required control protocol, telemetry, testing and curtailment trigger"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-23"
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "priority": "priority",
+      "status": "operational_products",
+      "mechanism": "South Australia: negotiated flexible load/import connection with Dynamic Operating Envelope (DOE).",
+      "regulator": "Australian Energy Regulator; state-specific arrangements",
+      "operator": "SA Power Networks (South Australia); other networks require separate verification",
+      "eligibility": "SA Power Networks commercial and industrial customers; loads above 500 kVA may be considered under NICC270. Other regions differ.",
+      "process": [
+        "Identify the network operator, connection location and requested firm and flexible load.",
+        "For SA Power Networks request a negotiated connection with flexible import under its 2025–30 policy.",
+        "Submit load profile, essential load and automatic response capability for engineering assessment.",
+        "Agree DOE interface, ramp rates, commissioning requirements, tariff and connection offer."
+      ],
+      "requirements": "Remote monitoring and automatic controls must receive and obey dynamic net import/export limits; flexible capacity can fall to zero.",
+      "costs": "SA Power Networks describes reduced augmentation charges and tariffs; actual cost depends on negotiated offer.",
+      "next_action": "Qualify a South Australia site with the local operator and request a DOE-based connection offer.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "SA Power Networks: flexible commercial and industrial connections",
+          "url": "https://control.sapowernetworks.com.au/connections/new-connections/commercial-industrial-and-developer-new-connections-typically-greater-than-100amps/flexible-connections-for-commercial-and-industrial-customers/",
+          "verified": true
+        },
+        {
+          "title": "SA Power Networks: Connection Policy 2025–30",
+          "url": "https://www.sapowernetworks.com.au/public/download.jsp?id=333418",
+          "verified": true
+        },
+        {
+          "title": "SA Power Networks: NICC270 (30 June 2025)",
+          "url": "https://www.sapowernetworks.com.au/public/download.jsp?id=9685",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "https://control.sapowernetworks.com.au/connections/new-connections/commercial-industrial-and-developer-new-connections-typically-greater-than-100amps/flexible-connections-for-commercial-and-industrial-customers/",
+      "source_effective_date": "SA Power Networks 2025–30 Connection Policy",
+      "caveats": "Regional offering, not a nationwide entitlement. Flexible capacity is not reserved; may be interrupted for extended periods.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "DOE controller design, firm/flexible load model, automated limit compliance and commissioning evidence.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Network-specific flexible load eligibility outside South Australia",
+        "Site-specific firm/flexible limits and tariff",
+        "DOE protocol, ramp rates and outage behavior"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "priority": "priority",
+      "status": "operator_conditional",
+      "mechanism": "SPP Conditional High Impact Large Load Service (CHILLS): non-firm transmission service accepted by FERC subject to condition.",
+      "regulator": "FERC and state utility regulators",
+      "operator": "Southwest Power Pool (SPP) transmission provider and serving utility; other regions differ",
+      "eligibility": "Eligible high-impact large loads in the SPP service area; local utility, transmission and tariff requirements apply.",
+      "process": [
+        "Identify the serving utility and transmission/RTO region.",
+        "For SPP, ask the utility or transmission customer about CHILLS eligibility and current tariff implementation.",
+        "Request transmission study and conditional-service terms, including interruption obligations.",
+        "Obtain written service and local interconnection arrangements; validate curtailment controls before relying on capacity."
+      ],
+      "requirements": "Comply with the applicable SPP tariff, utility service agreement and operator interruption requirements; verify technical conditions with the serving utility.",
+      "costs": "Tariff, connection and study charges depend on service and location; no national price.",
+      "next_action": "Confirm the applicable SPP tariff and serving-utility application procedure for a specific large-load site.",
+      "updated": "2026-11-24",
+      "sources": [
+        {
+          "title": "FERC order ER26-1323: SPP CHILLS tariff (5 June 2026)",
+          "url": "https://spp.org/documents/76880/20260605_order%20-%20revisions%20to%20add%20the%20conditional%20high%20impact%20large%20load%20service_er26-1323.pdf",
+          "verified": true
+        }
+      ],
+      "who_can_apply": "Owner/developer of the electrical installation or its authorized technical representative. Operator acceptance must be confirmed.",
+      "application_form": "https://spp.org/documents/76880/20260605_order%20-%20revisions%20to%20add%20the%20conditional%20high%20impact%20large%20load%20service_er26-1323.pdf",
+      "source_effective_date": "FERC order 5 June 2026; accepted effective 1 July 2026 subject to condition",
+      "caveats": "Regional non-firm transmission service, not a nationwide connection permit. Check compliance filing and local interconnection rights.",
+      "buyer": "Large factory, data-centre operator or developer with a documented MW requirement and an identified site.",
+      "gridpass_package": "Transmission/utility feasibility, firm and interruptible load model, control and proof plan.",
+      "prerequisites": [
+        "Authorized project applicant and confirmed site rights",
+        "Connection point/voltage and network operator",
+        "Target MW, start date and 8760-hour demand profile",
+        "List of controllable and protected loads"
+      ],
+      "unknowns": [
+        "Current compliance tariff and utility application details",
+        "Firm and non-firm MW, interruptions and service eligibility",
+        "Local interconnection, study costs and controls"
+      ],
+      "applicability": "Demand / electricity import. Not generation export or flexibility-market trading.",
+      "checked_at": "2026-11-24"
+    }
+  ],
+  "methodology": "Regulator and operator primary sources. A listed mechanism does not imply available capacity or guaranteed connection. Unverified markets require country-specific evidence."
+}

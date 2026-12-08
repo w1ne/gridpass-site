@@ -1,0 +1,79 @@
+{
+  "brand": "GridPass",
+  "version": "v1.2",
+  "received": "2026-11-26T14:20:39+01:00",
+  "source_author": "Simon Barczi",
+  "source_subject": "Gridpass logo",
+  "source_filename": "GridPass_Simon_2026-11-26_original.png",
+  "source_sha256": "0dedcb168f10eb7e1db6a8771f96b8e9a534e524921949ba841f5645bd3f0367",
+  "source_dimensions": [
+    1160,
+    1512
+  ],
+  "source_viewport_xywh": [
+    120,
+    0,
+    920,
+    920
+  ],
+  "source_colours": {
+    "navy": "#0B1F33",
+    "white": "#FFFFFF",
+    "lime": "#C9F23D"
+  },
+  "export_note": "Exact source artwork placed in a square SVG viewport. SVG files embed the supplied raster artwork; they are not claimed to be original vector masters.",
+  "files": {
+    "gridpass-mark-1024.png": {
+      "bytes": 54387,
+      "sha256": "01cacbfd726dee74960f0da61fc4bd88c2aa72d8dc840f3ea5f422a3d958ad63"
+    },
+    "gridpass-mark-128.png": {
+      "bytes": 4099,
+      "sha256": "d75e64bab26a53317e19440d8f2f2165cd8bae97b107c7ee798c98f914cc1109"
+    },
+    "gridpass-mark-16.png": {
+      "bytes": 332,
+      "sha256": "b9b1b7029d095d5ef42f4c711fe826f1a81a81647f3c01d84b6c7bfe24bb4302"
+    },
+    "gridpass-mark-180.png": {
+      "bytes": 5856,
+      "sha256": "c45ad5a01fada8aa163439586140a983d6ad2f8d61688d5b43cabe0d824e7c61"
+    },
+    "gridpass-mark-192.png": {
+      "bytes": 6347,
+      "sha256": "890f48e3707a4838cb03151b2180ad5e7a5ab70c6a058569629672b954756eb8"
+    },
+    "gridpass-mark-256.png": {
+      "bytes": 8916,
+      "sha256": "bb7ba680fddb89d70184bea0828018a4de5381f36a480d7dd18e0ffc58c1ed02"
+    },
+    "gridpass-mark-32.png": {
+      "bytes": 783,
+      "sha256": "b7ec4c63a658217cab07dceaa2276155dc28d5eb5651b3de99940594e41da493"
+    },
+    "gridpass-mark-400.png": {
+      "bytes": 15137,
+      "sha256": "94efe6f89654aeaded23302944c49f48ee99c7311d183e338934bbd4fbe77ed2"
+    },
+    "gridpass-mark-48.png": {
+      "bytes": 1406,
+      "sha256": "2f84666888974f13bf97ce657458519469079814c588dd6a91fbdf481d83b332"
+    },
+    "gridpass-mark-512.png": {
+      "bytes": 21268,
+      "sha256": "43d5b146a9ec193506d4b0ab07f26cbe91976d7e7c3e4c29ce1c9f13ae084ba0"
+    },
+    "gridpass-mark-64.png": {
+      "bytes": 2030,
+      "sha256": "eb024699ac46c57b5028d5700ab2a64c5b9c64fadd0ed024b98f27d93e82afca"
+    },
+    "gridpass-mark.png": {
+      "bytes": 33219,
+      "sha256": "3dc5038e6f3fab07ba61e8c837af19b83450c726b26d6688267e2b153706a29b"
+    },
+    "gridpass-mark.svg": {
+      "bytes": 44488,
+      "sha256": "d3fd2bd0f9cdf1c73ba38b51608b36935f0607c3558e5be189e7f27a6220c70f"
+    }
+  }
+}

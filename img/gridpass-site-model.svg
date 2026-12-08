@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="site" viewBox="0 0 640 430" role="img" aria-labelledby="siteT"><style>
+text {font-family: Inter, 'Segoe UI', system-ui, sans-serif}
+.lb {fill:#eaf0f8;font-weight:700}
+.sb {fill:#8fa3c2}
+.trk {fill:none;stroke:#1b2d4d;stroke-linecap:round}
+.flw {fill:none;stroke-linecap:round}
+</style>
+   <title id="siteT">Software illustration: an import limit is applied. The controller uses battery capacity first, then approved flexible site loads, then operator-owned opt-in workloads. Protected process and third-party tenant loads remain untouched.</title>
+   <defs>
+    <linearGradient id="gA" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2563eb"></stop><stop offset="1" stop-color="#60a5fa"></stop></linearGradient>
+    <linearGradient id="gG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#059669"></stop><stop offset="1" stop-color="#34d399"></stop></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity=".5"></feDropShadow></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"></feGaussianBlur></filter>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#101c31"></rect><line x1="0" y1="0" x2="0" y2="8" stroke="#1a2a45" stroke-width="3"></line></pattern>
+   </defs>
+   <!-- operator link -->
+   <g transform="translate(26,28)">
+    <rect x="0" y="0" width="168" height="44" rx="22" fill="#14284a" stroke="#2b4673"></rect>
+    <g transform="translate(22,22)" stroke="#fbbf24" stroke-width="2" fill="none" stroke-linecap="round"><path d="M-6,-6 a9,9 0 0 1 0,12 M6,-6 a9,9 0 0 0 0,12 M-11,-10 a15,15 0 0 1 0,20 M11,-10 a15,15 0 0 0 0,20"></path><circle r="2.2" fill="#fbbf24"></circle></g>
+    <text class="lb" x="44" y="28" font-size="15">Grid operator</text>
+   </g>
+   <path id="opPath" d="M194,50 C250,50 262,70 300,118" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="3 6" opacity=".55"></path>
+   <circle id="opDot" r="6" fill="#fbbf24" opacity="0" cx="194" cy="50"></circle>
+   <g id="opMsg" opacity="0">
+    <rect x="196" y="64" width="96" height="26" rx="13" fill="#3a2a08" stroke="#fbbf24"></rect>
+    <text x="244" y="82" font-size="13" font-weight="800" fill="#fde68a" text-anchor="middle" id="opMsgT">Limit 12 MW</text>
+   </g>
+   <!-- tracks -->
+   <path class="trk" d="M84,262 H470" stroke-width="26"></path>
+   <path class="trk" d="M470,262 V146 H486" stroke-width="20"></path>
+   <path class="trk" d="M470,262 V334 H486" stroke-width="20"></path>
+   <path class="trk" d="M298,262 V306" stroke-width="14"></path>
+   <path class="trk" d="M404,262 V306" stroke-width="14"></path>
+   <path class="flw" id="fGrid" d="M84,262 H470" stroke="#fbbf24" stroke-width="8.979637644746663" stroke-dasharray=".1 17.979637644746663" stroke-dashoffset="-5.271922394624658"></path>
+   <path class="flw" id="fA" d="M470,262 V146 H486" stroke="#fbbf24" stroke-width="8.333333333333334" stroke-dasharray=".1 17.333333333333336" stroke-dashoffset="-3.2435999983787545"></path>
+   <path class="flw" id="fB" d="M470,262 V334 H486" stroke="#fbbf24" stroke-width="5.416666666666667" stroke-dasharray=".1 14.416666666666668" stroke-dashoffset="-2.0510999989748004"></path>
+   <path class="flw" id="fBat" d="M298,306 V262" stroke="#60a5fa" stroke-width="0" stroke-dasharray="0 100" stroke-dashoffset="-0.8585999995708469"></path>
+   <path class="flw" id="fCool" d="M404,262 V306" stroke="#38bdf8" stroke-width="6.84" stroke-dasharray=".1 15.84" stroke-dashoffset="-1.5979499992012984"></path>
+   <!-- pylon -->
+   <g stroke="#9fb3d1" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M24,400 L52,148 L80,400 M31,340 L73,340 M37,285 L67,285 M42,232 L62,232 M31,340 L67,285 M73,340 L37,285 M37,285 L62,232 M67,285 L42,232"></path>
+    <path d="M16,178 H88 M24,200 H80 M52,148 V130"></path>
+   </g>
+   <text class="lb" x="52" y="424" font-size="15" text-anchor="middle">Grid</text>
+   <!-- gauge -->
+   <g filter="url(#sh)"><rect id="gBox" x="100" y="168" width="150" height="190" rx="16" fill="#0f1d36" stroke="#2b4673" stroke-width="2"></rect></g>
+   <text class="sb" x="175" y="192" font-size="13" text-anchor="middle">Grid connection</text>
+   <path d="M128,262 A47,47 0 0 1 222,262" fill="none" stroke="#1b2d4d" stroke-width="14" stroke-linecap="round"></path>
+   <path id="gArc" d="M128,262 A47,47 0 0 1 222,262" fill="none" stroke="#60a5fa" stroke-width="14" stroke-linecap="round" pathLength="100" stroke-dasharray="92.5662520678095 100"></path>
+   <line id="gLim" x1="211" y1="262" x2="233" y2="262" stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round"></line>
+   <text id="gNow" x="175" y="256" font-size="27" font-weight="800" text-anchor="middle" fill="#eaf0f8">18.5</text>
+   <text class="sb" x="175" y="276" font-size="12" text-anchor="middle">MW now</text>
+   <rect id="gLimBox" x="114" y="290" width="122" height="54" rx="10" fill="#16284a"></rect>
+   <text id="gLimT" x="175" y="312" font-size="13.5" text-anchor="middle" fill="#fbbf24" font-weight="700">Limit 20 MW</text>
+   <text id="gSt" x="175" y="333" font-size="14" text-anchor="middle" fill="#8fa3c2" font-weight="800">No limit now</text>
+   <!-- edge -->
+   <g filter="url(#sh)"><rect id="eBox" x="262" y="120" width="164" height="70" rx="14" fill="#13294d" stroke="#60a5fa" stroke-width="2.5"></rect></g>
+   <rect x="276" y="133" width="14" height="14" rx="3" fill="#60a5fa"></rect><circle id="eLed" cx="410" cy="140" r="5.5" fill="#34d399"></circle>
+   <circle id="eLedG" cx="410" cy="140" r="9" fill="#34d399" opacity=".4" filter="url(#glow)"></circle>
+   <text class="lb" x="344" y="161" font-size="17" text-anchor="middle">Edge controller</text>
+   <text class="sb" id="eSub" x="344" y="179" font-size="12.5" text-anchor="middle">watching every second</text>
+   <g stroke="#60a5fa" stroke-width="1.4" stroke-dasharray="2 5" fill="none" opacity=".5"><path d="M298,190 V250"></path><path d="M404,190 V250"></path><path d="M426,150 H458 V140"></path><path d="M262,160 H250"></path></g>
+   <!-- battery -->
+   <g filter="url(#sh)"><rect x="254" y="306" width="90" height="112" rx="12" fill="#0f1d36" stroke="#2b4673" stroke-width="2"></rect></g>
+   <text class="lb" x="299" y="326" font-size="13.5" text-anchor="middle">Battery</text>
+   <rect x="280" y="338" width="38" height="56" rx="5" fill="none" stroke="#9fb3d1" stroke-width="2.4"></rect><rect x="292" y="333" width="14" height="5" rx="2" fill="#9fb3d1"></rect>
+   <rect id="bFill" x="283" y="351" width="32" height="40" rx="3" fill="#34d399"></rect>
+   <text id="bPct" x="299" y="371" font-size="13" font-weight="800" text-anchor="middle" fill="#fff" stroke="#06101f" stroke-width="3.5" paint-order="stroke">80%</text>
+   <text id="bTxt" x="299" y="410" font-size="11" text-anchor="middle" fill="#8fa3c2">standby</text>
+   <!-- cooling -->
+   <g filter="url(#sh)"><rect x="352" y="306" width="104" height="112" rx="12" fill="#0f1d36" stroke="#2b4673" stroke-width="2"></rect></g>
+   <text class="lb" x="404" y="326" font-size="13.5" text-anchor="middle">Flexible site loads</text>
+   <g id="fans"><circle cx="386" cy="350" r="14" fill="#0a1424" stroke="#9fb3d1" stroke-width="1.8"></circle><g id="fan0" class="spin" style="transform: rotate(11.448deg);"><ellipse cx="386" cy="343.5" rx="3.8" ry="6.5" fill="#38bdf8" transform="rotate(0 386 350)"></ellipse><ellipse cx="386" cy="343.5" rx="3.8" ry="6.5" fill="#38bdf8" transform="rotate(120 386 350)"></ellipse><ellipse cx="386" cy="343.5" rx="3.8" ry="6.5" fill="#38bdf8" transform="rotate(240 386 350)"></ellipse></g><circle cx="422" cy="350" r="14" fill="#0a1424" stroke="#9fb3d1" stroke-width="1.8"></circle><g id="fan1" class="spin" style="transform: rotate(51.448deg);"><ellipse cx="422" cy="343.5" rx="3.8" ry="6.5" fill="#38bdf8" transform="rotate(0 422 350)"></ellipse><ellipse cx="422" cy="343.5" rx="3.8" ry="6.5" fill="#38bdf8" transform="rotate(120 422 350)"></ellipse><ellipse cx="422" cy="343.5" rx="3.8" ry="6.5" fill="#38bdf8" transform="rotate(240 422 350)"></ellipse></g><circle cx="404" cy="382" r="14" fill="#0a1424" stroke="#9fb3d1" stroke-width="1.8"></circle><g id="fan2" class="spin" style="transform: rotate(91.448deg);"><ellipse cx="404" cy="375.5" rx="3.8" ry="6.5" fill="#38bdf8" transform="rotate(0 404 382)"></ellipse><ellipse cx="404" cy="375.5" rx="3.8" ry="6.5" fill="#38bdf8" transform="rotate(120 404 382)"></ellipse><ellipse cx="404" cy="375.5" rx="3.8" ry="6.5" fill="#38bdf8" transform="rotate(240 404 382)"></ellipse></g></g>
+   <text id="cTxt" x="404" y="410" font-size="11" text-anchor="middle" fill="#8fa3c2">normal</text>
+   <!-- hall A -->
+   <g filter="url(#sh)"><rect x="486" y="30" width="146" height="216" rx="14" fill="#0f1d36" stroke="#2b4673" stroke-width="2"></rect></g>
+   <text class="lb" x="500" y="54" font-size="14">Opt-in workload</text>
+   <g id="jobs"><rect x="498" y="68" width="26" height="132" rx="5" fill="#0a1424" stroke="#2b4673" stroke-width="1.2"></rect><rect id="jb0" x="500.5" y="70.5" width="21" height="127" rx="3.5" fill="url(#gG)"></rect><rect x="531" y="68" width="26" height="132" rx="5" fill="#0a1424" stroke="#2b4673" stroke-width="1.2"></rect><rect id="jb1" x="533.5" y="70.5" width="21" height="127" rx="3.5" fill="url(#gA)"></rect><rect x="564" y="68" width="26" height="132" rx="5" fill="#0a1424" stroke="#2b4673" stroke-width="1.2"></rect><rect id="jb2" x="566.5" y="70.5" width="21" height="127" rx="3.5" fill="url(#gA)"></rect><rect x="597" y="68" width="26" height="132" rx="5" fill="#0a1424" stroke="#2b4673" stroke-width="1.2"></rect><rect id="jb3" x="599.5" y="70.5" width="21" height="127" rx="3.5" fill="url(#gA)"></rect></g>
+   <g font-size="11" fill="#8fa3c2"><rect x="498" y="208" width="9" height="9" rx="2" fill="#34d399"></rect><text x="511" y="216.5">inference</text><rect x="566" y="208" width="9" height="9" rx="2" fill="#60a5fa"></rect><text x="579" y="216.5">training</text></g>
+   <text id="aTxt" x="559" y="236" font-size="12" text-anchor="middle" fill="#8fa3c2" font-weight="600">opt-in work: full setting</text>
+   <!-- hall B -->
+   <g filter="url(#sh)"><rect x="486" y="262" width="146" height="156" rx="14" fill="url(#hatch)" stroke="#5b6f92" stroke-width="2" stroke-dasharray="7 5"></rect></g>
+   <text class="lb" x="500" y="286" font-size="14">Protected loads</text>
+   <g id="lock" transform="translate(500,298)"><circle id="lockG" cx="11" cy="16" r="15" fill="#fbbf24" opacity="0" filter="url(#glow)"></circle><rect x="0" y="12" width="22" height="18" rx="3.5" fill="#fbbf24"></rect><path d="M4.5,12 v-4.5 a6.5,6.5 0 0 1 13,0 V12" fill="none" stroke="#fbbf24" stroke-width="3.2"></path></g>
+   <text x="530" y="314" font-size="14" font-weight="800" fill="#fde68a">Not touched</text>
+   <text class="sb" x="530" y="329" font-size="10.5">process or tenant loads</text>
+   <g id="racks"><rect x="502" y="344" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="502" y="364" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="502" y="384" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="533" y="344" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="533" y="364" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="533" y="384" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="564" y="344" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="564" y="364" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="564" y="384" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="595" y="344" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="595" y="364" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect><rect x="595" y="384" width="24" height="13" rx="2" fill="#2b3d5c" stroke="#3b5175" stroke-width="1"></rect></g>
+  </svg>

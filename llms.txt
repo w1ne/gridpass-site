@@ -1,0 +1,48 @@
+# GridPass
+
+> GridPass is a European engineering company that helps factories and data centres get and use grid capacity: capacity reviews, flexible grid connections, site load balancing and on-site power. The network operator decides capacity and connection terms; GridPass does the assessment, planning and control integration on the customer side.
+
+Contact: andrii@gridpass.eu. A free first site review is available at https://gridpass.co/get-your-gridpass/
+
+## Services
+
+- [Free first site review](https://gridpass.co/get-your-gridpass/): Review of a business site, its power need and the routes to investigate more usable grid capacity.
+- [Energy and capacity optimisation](https://gridpass.co/energy-optimisation/): Review contracted capacity, peak demand and energy costs.
+- [Business grid access](https://gridpass.co/business-grid-access/): Early customer-side review of connection terms and options.
+- [Data-centre flexibility](https://gridpass.co/data-centre-flexibility/): Flexible connection assessment and pilot for data centres.
+- [On-site power](https://gridpass.co/on-site-power/): Feasibility, permit map and control integration for gas engines or turbines that bridge a late or distant grid connection.
+- [Nuclear feasibility](https://gridpass.co/nuclear-feasibility/): Microreactor and SMR feasibility: site suitability, power-system modelling, technology comparison, cost scenarios and a development roadmap.
+- [Factories](https://gridpass.co/industry/): Flexible connection capacity for factories while protecting process lines.
+- [Site power feasibility](https://gridpass.co/site-power-feasibility/): Screen a proposed site for demand, connection options and flexible capacity before committing.
+- [Load balancing](https://gridpass.co/load-balancing/): Balance battery, approved site loads and opt-in workloads against a grid limit.
+- [For grid operators](https://gridpass.co/grid-operators/): Customer-side control boundaries, limit response and event evidence.
+
+- [How we work](https://gridpass.co/how-we-work/): The five steps from a free site review to a scoped study, supervised pilot and operating plan.
+
+## Agent interface (MCP)
+
+- Streamable HTTP: https://gridpass.co/api/mcp
+- Tool evaluate_flexibility: anonymous, free, independent numerical screening.
+- Tool design_data_centre: read-only; turns a short description or partial scenario into a validated concept scenario with stated facts, assumptions and questions.
+- Tool simulate_flexible_connection: read-only; deterministic event and recovery simulation (import vs ceiling, GPU power and throughput, deferred work, battery state of charge).
+- Tool compare_connection_options: read-only; like-for-like firm-only, GPU/cooling control, battery-only and combined comparison with a site brief.
+- Tool prepare_site_review: read-only preview of the exact review request and a short-lived confirmation token. Saves nothing.
+- Tool request_free_site_review: submits an enquiry only after explicit approval to share contact details (new flow: confirmation token from prepare_site_review). The initial review is free; no paid work is authorized.
+- [Agent interface documentation](https://gridpass.co/agents/).
+
+## Tools and examples
+
+- [GridPass Studio](https://gridpass.co/studio/): design a flexible data centre concept, simulate grid restrictions and compare battery, GPU power control and combined options. Simulated, not live.
+- [Flexibility assessment calculator](https://gridpass.co/tools/flexibility-assessment/): screen notice, event duration, recovery, available resource power and variable cost.
+
+
+- [Cost of grid connection delay calculator](https://gridpass.co/tools/cost-of-delay/): What waiting for a firm connection costs and what an earlier start is worth.
+- [Peak and capacity check](https://gridpass.co/tools/peak-capacity-check/): Whether a site fits its grid limit, with a first battery size.
+- [Grid connection glossary](https://gridpass.co/glossary/): Plain definitions of grid connection terms.
+- [Flexible connection simulation](https://gridpass.co/dispatch/): Interactive software simulation of flexible grid control.
+- [Flexible connection replay](https://gridpass.co/replay/): One year of data-centre demand replayed against a flexible connection.
+- [Data-centre case study](https://gridpass.co/case-study/): Interactive illustrative study of an earlier energisation with a flexible limit.
+
+## Writing
+
+- [Blog](https://gridpass.co/blog/): Engineering notes on grid connections and site power control. RSS: https://gridpass.co/blog/rss.xml
