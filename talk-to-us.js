@@ -5,7 +5,8 @@
   const BOOKING = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1gwc9FVTghyo3xowpf1Uk7SAP7OQJVZBGeUMmpLtXo8hlyW3piHZpJ-sv_x5eVL6A1mark4syk';
 
   const css = document.createElement('link');
-  css.rel = 'stylesheet'; css.href = '/talk-to-us.css?v=1';
+  const selfBase = (document.currentScript && document.currentScript.src) || location.href;
+  css.rel = 'stylesheet'; css.href = new URL('talk-to-us.css?v=1', selfBase).href;
   document.head.appendChild(css);
 
   const root = document.createElement('div');
