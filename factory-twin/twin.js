@@ -417,7 +417,7 @@ function buildPlan(series, cap) {
       const charge = Math.max(0, Math.min(BATT_KW, (cap * 0.92 - kw), (BATT_KWH - soc) / 0.25));
       if (charge > 0.5) { soc += charge * 0.25; batt = -charge; mode = 'recharge'; recharge += 0.25; }
     }
-    plan[i] = { kw, batt, shed, target: kw - batt, residual, mode, soc };
+    plan[i] = { kw, batt, shed, target: kw - batt - shed, residual, mode, soc };
   }
   return { plan, stats: { shifted, curtailed, constrained, breach, recharge } };
 }
