@@ -70,6 +70,6 @@
   overlay.addEventListener('click', (e) => { if (e.target === overlay) setOpen(false); });
   panel.addEventListener('click', (e) => e.stopPropagation());
   document.addEventListener('keydown', (e) => { if (open && e.key === 'Escape') { e.preventDefault(); setOpen(false); } });
-  document.querySelectorAll('a[href="/gridpass-site/meet"]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); setOpen(true); }));
+  document.querySelectorAll('a[href="https://gridpass.co/meet"]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); setOpen(true); }));
   if (location.hash === '#book') setOpen(true);
 })();
